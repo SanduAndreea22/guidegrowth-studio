@@ -1,7 +1,6 @@
 PROJECT RULES
 Document ID: GOV-001
 File: `00-GOVERNANCE/project-rules.md`
-Version: 1.0
 1. Scopul documentului
 Acest document stabilește regulile generale de organizare, dezvoltare și administrare a proiectului TikTok Guide Studio.
 Regulile sunt obligatorii pentru toate componentele proiectului, inclusiv Core System, AI Agents, Workflow și Output.
