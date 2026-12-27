@@ -8,6 +8,7 @@ Scopul este menținerea unei structuri clare, evitarea duplicatelor și păstrar
 Claude Code trebuie să respecte structura de directoare stabilită în planul proiectului.
 Documentele și fișierele trebuie plasate în directoarele corespunzătoare responsabilității lor.
 Structura nu trebuie modificată autonom dacă schimbarea afectează organizarea arhitecturală aprobată.
+Din planul proiectului sunt obligatorii structura de directoare și ordinea etapelor. Regulile de aprobare, salvare și versionare sunt cele din `00-GOVERNANCE/` și înlocuiesc prevederile diferite din plan.
 3. Crearea fișierelor
 Claude Code poate crea autonom toate fișierele prevăzute în planul proiectului.
 Nu este necesară aprobarea Andreei pentru crearea:
@@ -60,6 +61,7 @@ Claude Code trebuie să verifice:
 * respectarea structurii proiectului.
 
 Un fișier nu trebuie declarat salvat dacă operațiunea nu a fost executată cu succes.
+În repository nu se salvează integral conținut comercial plătit sau date personale.
 8. Repository și branch-uri
 Proiectul utilizează branch-ul `main` pentru integrarea modificărilor.
 Lucrul se desfășoară direct pe `main`, fără Pull Requests.

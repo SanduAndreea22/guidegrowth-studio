@@ -73,6 +73,8 @@ Dacă două documente de același nivel conțin instrucțiuni contradictorii:
 2. Dacă nu se poate determina clar care regulă este mai restrictivă, se solicită decizia Andreei.
 3. Nu se modifică autonom niciunul dintre documente pentru a elimina conflictul.
 
+Regula mai restrictivă nu poate introduce o aprobare exclusă expres de `approval-protocol.md`. În acest caz se solicită decizia Andreei.
+
 3.3. Conflict între instrucțiuni permanente și temporare
 O instrucțiune temporară poate constitui o excepție numai dacă Andreea precizează explicit acest lucru.
 Excepția se aplică exclusiv sarcinii și perioadei indicate.

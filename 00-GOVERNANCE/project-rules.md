@@ -108,6 +108,8 @@ Andreea
 
 * Final Approval pentru livrabilele de marketing înainte de publicare sau utilizare comercială.
 
+TikTok Director răspunde și de content calendars și campaigns. Muse TikTok trimite problemele de execuție Copywriterului și pe cele strategice Directorului. După două runde de revizuire decide Andreea.
+
 Aprobarea finală a conținutului nu trebuie confundată cu aprobarea tehnică a implementării sistemului.
 7. Reguli privind documentația
 Toate documentele trebuie:
@@ -126,7 +128,7 @@ Statusurile au următoarele semnificații:
 
 * `DRAFT`: document în lucru, fără valoare de regulă aprobată.
 * `APPROVED`: conținut aprobat de Andreea.
-* `VERIFIED`: document verificat în repository, la versiunea și commit-ul identificat.
+* `VERIFIED`: document verificat în repository, la commit-ul identificat.
 
 `VERIFIED` este singurul status care conferă documentului caracter oficial în repository.
 Un document `APPROVED`, dar neverificat în repository, nu poate fi prezentat drept document oficial verificat.
@@ -138,6 +140,7 @@ Claude Code nu poate rezolva un conflict prin modificarea autonomă a unei regul
 Orice modificare permanentă a regulilor trebuie propusă Andreei.
 Modificarea poate fi aplicată numai după aprobarea explicită.
 Corecturile tehnice care nu schimbă regulile, arhitectura sau comportamentul aprobat pot fi implementate autonom.
+Procedura de aprobare este definită în `approval-protocol.md`, care este referința în acest domeniu.
 11. Responsabilitatea implementării
 Claude Code este responsabil pentru:
 
@@ -149,6 +152,7 @@ Claude Code este responsabil pentru:
 * semnalarea problemelor care necesită o decizie a Andreei.
 
 Nu trebuie să solicite aprobări pentru acțiuni deja permise de plan și de regulile existente.
+Un agent este validat numai după un test documentat în `06-TESTING/`.
 12. Regula fundamentală
 Regulile se aprobă. Implementarea se execută.
 Andreea decide ce reguli guvernează sistemul și aprobă modificările acestora.

@@ -2,12 +2,13 @@
 
 ## 27.12.2026
 
-- GOV-002 Instruction Hierarchy v1.2: aprobat de Andreea și adăugat în `00-GOVERNANCE/instruction-hierarchy.md`.
-- GOV-001 Project Rules v1.2: aprobat de Andreea și actualizat în `00-GOVERNANCE/project-rules.md`.
-- GOV-003 Approval Protocol v1.0: document nou, aprobat de Andreea, publicat în `00-GOVERNANCE/approval-protocol.md`.
-- GOV-001 Project Rules: textul versiunii 1.0 a înlocuit versiunea 1.2, la cererea Andreei, în `00-GOVERNANCE/project-rules.md`.
-- GOV-001 Project Rules: eliminat câmpul `Version`, la cererea Andreei.
-- GOV-002 Instruction Hierarchy: text înlocuit cu cel trimis de Andreea, în `00-GOVERNANCE/instruction-hierarchy.md`.
-- GOV-003 Approval Protocol: text înlocuit cu cel trimis de Andreea, în `00-GOVERNANCE/approval-protocol.md`.
-- GOV-004 File Management Rules: document nou, text trimis de Andreea, în `00-GOVERNANCE/file-management-rules.md`.
-- GOV-005 (`00-GOVERNANCE/version-control.md`): document nou, text trimis de Andreea. Motiv: regulile de gestionare a modificărilor. În manifest s-a eliminat coloana de versiune, pentru că documentele nu au versiuni numerotate.
+- GOV-002 Instruction Hierarchy v1.2: aprobat de Andreea și adăugat în `00-GOVERNANCE/instruction-hierarchy.md`. Motiv: ierarhia instrucțiunilor. Commit: `de138cf`.
+- GOV-001 Project Rules v1.2: aprobat de Andreea și actualizat în `00-GOVERNANCE/project-rules.md`. Motiv: regulile proiectului. Commit: `1d80362`.
+- GOV-003 Approval Protocol v1.0: document nou, aprobat de Andreea, publicat în `00-GOVERNANCE/approval-protocol.md`. Motiv: protocolul de aprobare. Commit: `894eff1`.
+- GOV-001 Project Rules: textul versiunii 1.0 a înlocuit versiunea 1.2, la cererea Andreei, în `00-GOVERNANCE/project-rules.md`. Motiv: text nou trimis de Andreea. Commit: `4efe499`.
+- GOV-001 Project Rules: eliminat câmpul `Version`, la cererea Andreei. Motiv: documentele nu au versiuni. Commit: `b0f75e3`.
+- GOV-002 Instruction Hierarchy: text înlocuit cu cel trimis de Andreea, în `00-GOVERNANCE/instruction-hierarchy.md`. Motiv: text nou trimis de Andreea. Commit: `5405984`.
+- GOV-003 Approval Protocol: text înlocuit cu cel trimis de Andreea, în `00-GOVERNANCE/approval-protocol.md`. Motiv: text nou trimis de Andreea. Commit: `dd88b78`.
+- GOV-004 File Management Rules: document nou, text trimis de Andreea, în `00-GOVERNANCE/file-management-rules.md`. Motiv: regulile de administrare a fișierelor. Commit: `0fa0aaa`.
+- GOV-005 (`00-GOVERNANCE/version-control.md`): document nou, text trimis de Andreea. Motiv: regulile de gestionare a modificărilor. În manifest s-a eliminat coloana de versiune, pentru că documentele nu au versiuni numerotate. Commit: `48d5b27`.
+- `00-GOVERNANCE/` (GOV-001 – GOV-005) și `CLAUDE.md`: aplicate corecturile din audit (A1, A2, B1–B8, C1–C4, D). Motiv: eliminarea contradicțiilor și a lacunelor, la cererea Andreei.

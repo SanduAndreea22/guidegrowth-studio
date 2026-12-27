@@ -5,6 +5,7 @@ File: `00-GOVERNANCE/version-control.md`
 Acest document stabilește regulile de gestionare, evidență și urmărire a modificărilor efectuate în proiectul TikTok Guide Studio.
 Scopul este păstrarea unui istoric tehnic clar, identificarea modificărilor și posibilitatea de a verifica starea reală a repository-ului.
 Proiectul nu utilizează un sistem de versionare a documentelor. Istoricul modificărilor este gestionat prin Git.
+Fișierul păstrează numele `version-control.md` din structura planului; nu implică versiuni numerotate.
 2. Principii fundamentale
 Toate modificările efectuate în proiect trebuie să fie trasabile prin Git.
 Claude Code trebuie să respecte următoarele principii:
@@ -81,28 +82,30 @@ Acest status confirmă aprobarea conținutului, nu verificarea existenței sale 
 7.2. Status VERIFIED
 Statusul `VERIFIED` poate fi utilizat numai după verificarea efectivă a fișierului în GitHub.
 Manifestul trebuie să identifice commit-ul verificat.
+Orice modificare a unui fișier VERIFIED îi retrage statusul până la verificarea noului conținut și actualizarea commit-ului în manifest.
 `VERIFIED` este singurul status care conferă documentului caracter oficial verificat în repository.
 8. Fluxul de integrare a documentelor oficiale
 Pentru documentele care trebuie integrate în repository ca documente oficiale, Claude Code execută următorul flux:
-Etapa 1. Salvare
+Fluxul se aplică documentelor din `00-GOVERNANCE/`, `01-CORE-SYSTEM/`, `02-AGENTS/`, `.claude/agents/` și `03-WORKFLOW/`. Livrabilele din `05-OUTPUT/` nu se trec în manifest.
+Pasul 1. Salvare
 Salvează documentul în locația stabilită.
-Etapa 2. Verificare locală
+Pasul 2. Verificare locală
 Verifică existența fișierului, calea și integritatea conținutului.
-Etapa 3. Actualizarea manifestului
+Pasul 3. Actualizarea manifestului
 Actualizează `PROJECT-MANIFEST.md` cu statusul `APPROVED`, dacă documentul a fost aprobat.
-Etapa 4. Changelog
+Pasul 4. Changelog
 Înregistrează modificarea în `CHANGELOG.md`, conform regulilor proiectului.
-Etapa 5. Primul commit și push
+Pasul 5. Primul commit și push
 Include documentul, manifestul și changelog-ul în primul commit și execută push pe `main`.
 Sincronizează branch-ul sesiunii cu modificările integrate, dacă acesta este utilizat.
-Etapa 6. Verificare GitHub
+Pasul 6. Verificare GitHub
 Verifică efectiv fișierul și commit-ul în repository-ul GitHub.
-Etapa 7. Actualizarea statusului
+Pasul 7. Actualizarea statusului
 Dacă verificarea reușește, actualizează exclusiv statusul documentului din manifest la `VERIFIED` și înregistrează commit-ul verificat.
-Etapa 8. Al doilea commit și push
+Pasul 8. Al doilea commit și push
 Salvează și integrează actualizarea manifestului printr-un al doilea commit și push pe `main`.
 Sincronizează din nou branch-ul sesiunii, dacă acesta este utilizat.
-Toate operațiunile din acest flux fac parte din aceeași autorizare de execuție. Nu este necesară solicitarea unei aprobări separate pentru fiecare etapă tehnică.
+Toate operațiunile din acest flux fac parte din aceeași autorizare de execuție. Nu este necesară solicitarea unei aprobări separate pentru fiecare pas tehnic.
 9. CHANGELOG.md
 `CHANGELOG.md` păstrează evidența modificărilor relevante ale proiectului.
 Înregistrările trebuie să includă:
@@ -129,6 +132,8 @@ Nu trebuie:
 * să rescrie istoricul Git fără autorizare;
 * să efectueze push-uri distructive;
 * să ignore conflictele dintre branch-uri.
+
+Documentele APPROVED sau VERIFIED nu se șterg și nu se redenumesc fără aprobarea Andreei. Force push este interzis fără autorizarea ei explicită, pentru operațiunea respectivă.
 
 Dacă există riscul pierderii unor modificări, operațiunea se oprește până la clarificarea situației tehnice.
 12. Responsabilități

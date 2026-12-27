@@ -32,11 +32,12 @@ Aprobarea explicită a Andreei este obligatorie înainte de:
 * introducerea unor reguli noi;
 * eliminarea sau înlocuirea unor reguli existente.
 
+Documentele Core System, instrucțiunile agenților și workflow-urile pot fi create autonom ca DRAFT. Regulile noi pe care le conțin devin obligatorii numai după aprobarea Andreei, care poate fi dată pentru un pachet de documente.
+
 2.4. Corecturile tehnice
 Claude Code poate remedia autonom probleme tehnice și poate adapta implementarea atât timp cât nu modifică regulile sau arhitectura stabilită.
 2.5. Transmiterea documentelor
-Un document integral transmis de Andreea cu status `APPROVED` este considerat aprobat și autorizat pentru salvare.
-Un document marcat `DRAFT` sau „pentru analiză” nu este autorizat pentru salvare ca document aprobat.
+Un document integral transmis de Andreea este considerat aprobat și autorizat pentru salvare, cu excepția celui marcat `DRAFT` sau „pentru analiză”.
 3. Tipuri de aprobare
 3.1. Aprobarea regulilor
 Este necesară pentru orice schimbare permanentă a regulilor sau arhitecturii.
@@ -77,6 +78,7 @@ Nu este necesară aprobarea individuală a fiecărei operațiuni interne efectua
 Claude Code poate modifica documentele tehnice pentru a corecta erori sau pentru a reflecta implementarea efectivă, fără să schimbe sensul regulilor aprobate.
 Dacă o modificare schimbă o regulă permanentă, aceasta trebuie propusă Andreei înainte de aplicare.
 Nu se creează documente oficiale duplicate pentru a evita modificarea documentului existent.
+Documentele din `00-GOVERNANCE/` și `01-CORE-SYSTEM/` nu sunt documentație tehnică. Textul lor se modifică numai cu aprobarea Andreei.
 8. Salvarea și verificarea în repository
 Claude Code este responsabil pentru executarea operațiunilor tehnice de salvare și verificare a documentelor, conform regulilor de administrare a fișierelor.
 Operațiunile de commit, push și sincronizare a branch-urilor fac parte din execuția tehnică atunci când sunt prevăzute de fluxul de lucru.
