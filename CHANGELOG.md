@@ -10,3 +10,4 @@
 - GOV-002 Instruction Hierarchy: text înlocuit cu cel trimis de Andreea, în `00-GOVERNANCE/instruction-hierarchy.md`.
 - GOV-003 Approval Protocol: text înlocuit cu cel trimis de Andreea, în `00-GOVERNANCE/approval-protocol.md`.
 - GOV-004 File Management Rules: document nou, text trimis de Andreea, în `00-GOVERNANCE/file-management-rules.md`.
+- GOV-005 (`00-GOVERNANCE/version-control.md`): document nou, text trimis de Andreea. Motiv: regulile de gestionare a modificărilor. În manifest s-a eliminat coloana de versiune, pentru că documentele nu au versiuni numerotate.
