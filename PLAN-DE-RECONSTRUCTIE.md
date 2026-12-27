@@ -288,12 +288,7 @@ Fiecare document aprobat va avea:
 
 Git va păstra istoricul tehnic al versiunilor.
 
-Repository-ul va utiliza:
-- `main` pentru versiunile oficiale;
-- branch-uri separate pentru modificări propuse;
-- Pull Requests pentru revizuirea modificărilor, acolo unde fluxul de lucru permite.
-
-Branch-ul `main` va fi protejat împotriva modificărilor directe, iar integrarea va necesita aprobarea Andreei.
+Repository-ul va utiliza `main` pentru documentele proiectului. Claude salvează direct în `main`, exclusiv cu autorizarea explicită a Andreei. Statusul fiecărui document (DRAFT, APPROVED, VERIFIED) arată dacă este oficial.
 
 Nicio versiune neaprobată nu poate înlocui versiunea oficială.
 
