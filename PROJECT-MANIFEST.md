@@ -5,4 +5,4 @@
 | — | `PLAN-DE-RECONSTRUCTIE.md` | 1.0 | DRAFT | — | — |
 | GOV-001 | `00-GOVERNANCE/project-rules.md` | 1.0 | VERIFIED | 27.12.2026 | `b0f75e3` |
 | GOV-002 | `00-GOVERNANCE/instruction-hierarchy.md` | — | VERIFIED | 27.12.2026 | `5405984` |
-| GOV-003 | `00-GOVERNANCE/approval-protocol.md` | 1.0 | VERIFIED | 27.12.2026 | `894eff1` |
+| GOV-003 | `00-GOVERNANCE/approval-protocol.md` | — | APPROVED | 27.12.2026 | — |
