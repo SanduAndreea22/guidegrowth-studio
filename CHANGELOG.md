@@ -9,3 +9,4 @@
 - GOV-001 Project Rules: eliminat câmpul `Version`, la cererea Andreei.
 - GOV-002 Instruction Hierarchy: text înlocuit cu cel trimis de Andreea, în `00-GOVERNANCE/instruction-hierarchy.md`.
 - GOV-003 Approval Protocol: text înlocuit cu cel trimis de Andreea, în `00-GOVERNANCE/approval-protocol.md`.
+- GOV-004 File Management Rules: document nou, text trimis de Andreea, în `00-GOVERNANCE/file-management-rules.md`.
