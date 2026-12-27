@@ -3,9 +3,9 @@ TikTok Guide Studio
 Identificator: GOV-001
 Fișier: `project-rules.md`
 Versiune: 1.2
-Status: FINAL, PENDING APPROVAL
+Status: APPROVED
 Data creării: 27.12.2026
-Data aprobării: PENDING
+Data aprobării: 27.12.2026
 Autoritate de aprobare: Andreea
 1. SCOPUL DOCUMENTULUI
 Acest document stabilește regulile generale de organizare, dezvoltare, administrare și utilizare a proiectului TikTok Guide Studio.
@@ -373,8 +373,8 @@ Prezentul document funcționează împreună cu:
 16. STATUS ȘI ISTORIC
 Identificator: GOV-001
 Versiune: 1.2
-Status: FINAL, PENDING APPROVAL
-Data aprobării: PENDING
+Status: APPROVED
+Data aprobării: 27.12.2026
 Autoritate de aprobare: Andreea
 Istoric versiuni:
 
@@ -382,6 +382,6 @@ Istoric versiuni:
 * v1.1: Clarificarea limbii oficiale, a autorității Andreei, a autorizării operațiunilor repository și a ordinii de implementare.
 * v1.2: Extinderea protocolului de aprobare și salvare de la șase la șapte pași, introducerea confirmării VERIFIED și alinierea regulilor de guvernanță cu GOV-002.
 
-APROBARE FINALĂ: PENDING
+APROBARE FINALĂ: APROBAT de Andreea, 27.12.2026
 VERIFICARE: PENDING
 Documentul devine oficial numai după aprobarea Andreei, salvarea versiunii aprobate și verificarea efectivă în repository.
