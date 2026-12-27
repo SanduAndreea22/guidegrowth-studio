@@ -3,6 +3,6 @@
 | ID | Document | Versiune | Status | Data aprobării | Commit verificat |
 |---|---|---|---|---|---|
 | — | `PLAN-DE-RECONSTRUCTIE.md` | 1.0 | DRAFT | — | — |
-| GOV-001 | `00-GOVERNANCE/project-rules.md` | 1.0 | VERIFIED | 27.12.2026 | `4efe499` |
+| GOV-001 | `00-GOVERNANCE/project-rules.md` | 1.0 | VERIFIED | 27.12.2026 | `b0f75e3` |
 | GOV-002 | `00-GOVERNANCE/instruction-hierarchy.md` | 1.2 | VERIFIED | 27.12.2026 | `de138cf` |
 | GOV-003 | `00-GOVERNANCE/approval-protocol.md` | 1.0 | VERIFIED | 27.12.2026 | `894eff1` |
