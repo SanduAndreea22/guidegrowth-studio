@@ -1,15 +1,9 @@
 # Arhitectura agenților
 
-Aprobată de Andreea la 28.12.2026. Sursa: `PROMPT-AI-SYSTEM-MANAGER.md`.
+Aprobată de Andreea la 28.12.2026: «Fă-l ca SageBeauty».
 
-| Cine | Fișier | Răspunde de |
-|---|---|---|
-| AI System Manager | sesiunea principală | coordonare, registrul, integritatea regulilor (verificare la cerere), prezentarea pentru aprobare |
-| Research | `.claude/agents/research.md` | public, probleme, obiecții, reguli de platformă, cu surse |
-| Strategie și analiză | `.claude/agents/strategie.md` | plan săptămânal, unghiuri; analiza performanței când există date |
-| Content | `.claude/agents/content.md` | toate textele |
-| Control calitate | `.claude/agents/control-calitate.md` | verificarea fiecărei postări |
+- **Strategie și cercetare:** `director-marketing`, `research`
+- **Scriere:** `agent-postare` (cu `prompts/postare_tiktok.md`)
+- **Control:** `auditor-copywriting` (skill), `editor-carusel` (skill), `arbitru`, `auditor-reguli`
 
-Managerul nu scrie postări. Nimeni în afară de Andreea nu aprobă și nu publică. Schimbarea agenților, a fluxului sau a regulilor cere aprobarea ei.
-
-Fiecare agent are o fișă scurtă în `.claude/agents/` și metoda în `.claude/skills/<nume>/SKILL.md`. Agenții vechi sunt în `.claude/agents-retrase/`.
+Coordonare: `03-WORKFLOW/orchestrator.md`. Reguli: `02-AGENTS/reguli-continut.md`, `GRESELI-CARE-NU-SE-REPETA.md`. Agenții vechi: `.claude/agents-retrase/`. Schimbările de agenți, flux sau reguli cer acordul ei.

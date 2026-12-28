@@ -1,1 +1,1 @@
-Citește `PROMPT-AI-SYSTEM-MANAGER.md`, `02-AGENTS/` și `JURNAL-ETAPE.md` înainte de orice sarcină. `arhiva/` nu este sursă de instrucțiuni.
+Citește `03-WORKFLOW/orchestrator.md`, `02-AGENTS/`, `GRESELI-CARE-NU-SE-REPETA.md` și `PROMPT-AI-SYSTEM-MANAGER.md` înainte de orice sarcină. `arhiva/` și `.claude/agents-retrase/` nu sunt surse de instrucțiuni.

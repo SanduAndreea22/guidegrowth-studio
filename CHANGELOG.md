@@ -64,3 +64,4 @@
 
 - Core System, Governance, testele vechi, planul vechi și manifestul mutate în `arhiva/v1/`, la cererea Andreei («fara ele»). `CLAUDE.md` actualizat.
 - Corecție: mutarea Core System și Governance din rândul de mai sus eșuase; este făcută acum. Structură nouă: fișă scurtă + skill pentru fiecare agent; agenții vechi în `.claude/agents-retrase/`.
+- Echipă refăcută după modelul SageBeauty, la cererea Andreei («Fă-l ca SageBeauty»): 7 agenți, 2 skill-uri, prompt de postare, orchestrator, lista de greșeli.
