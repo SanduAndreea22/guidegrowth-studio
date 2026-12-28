@@ -24,3 +24,4 @@
 | — | `02-AGENTS/agent-architecture.md` | VERIFIED | 28.12.2026 | `4fdffd5` |
 | — | `02-AGENTS/tiktok-director-reference.md` | VERIFIED | 28.12.2026 | `d0a0ec4` |
 | — | `02-AGENTS/tiktok-copywriter-reference.md` | VERIFIED | 28.12.2026 | `0518a87` |
+| — | `02-AGENTS/muse-tiktok-reference.md` | APPROVED | 28.12.2026 | — |
