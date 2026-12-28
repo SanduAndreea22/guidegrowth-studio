@@ -137,12 +137,14 @@ Criterii de clasificare. Nivelul descrie cât de grav ar fi dacă elementul ar f
 | Promisiune de venit, câștig sau rezultat, în orice material sau pagină existentă | Critic |
 | Indicii de schemă piramidală: comision din vânzările altora, recrutare sau intrare plătită | Critic |
 | Lipsa dreptului de revânzare | Critic |
-| Material de arătat, oferit sau livrat fără drept documentat, inclusiv unul care conține date personale ale altor persoane | Critic |
+| Fișier care există și ar fi arătat, oferit sau livrat fără drept documentat, inclusiv unul care conține date personale ale altor persoane | Critic |
+| Nume, brand sau elemente vizuale ale autorului original folosite într-un material fără acordul cerut de licență | Critic |
 | Informație comercială dovedit falsă | Critic |
 | Eligibilitate neconfirmată pentru un model cu revânzare succesivă, fără indiciile de mai sus | Ridicat |
 | Preț activ sau destinație de vânzare neconfirmate | Ridicat |
 | Clauză de licență neclară sau contradictorie (inclusiv denumire sau modificare) | Ridicat |
-| Bonus, suport sau caracteristică afirmată undeva și neverificată | Ridicat |
+| Bonus, suport, caracteristică sau superlativ afirmat undeva și neverificat, inclusiv un bonus care nu a fost găsit între fișiere (devine critic numai dacă e dovedit fals sau dacă fișierul există și se livrează fără drept) | Ridicat |
+| Conținut livrat care tratează o temă restricționată de platformă (de exemplu network marketing) și nu a fost verificat | Ridicat |
 | Testimonial fără sursă sau nepotrivire între material și pagina de vânzare | Ridicat |
 | Condiție juridică neverificată care apare în informarea cumpărătorului | Ridicat |
 | Versiunea licenței neconfirmată, fără alt semn că s-a schimbat | Moderat |
