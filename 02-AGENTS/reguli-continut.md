@@ -1,6 +1,6 @@
 # Reguli de conținut (loc unic pentru toți agenții)
 
-Sursa: promptul Andreei (secțiunile 4, 5, 7), `01-CORE-SYSTEM/` și confirmările ei.
+Sursa: `PROMPT-AI-SYSTEM-MANAGER.md`, confirmările Andreei și fișa produsului.
 
 ## Direcția
 - Nu descriem ghidul. Pornim de la problema omului și arătăm revânzarea ca soluție posibilă.

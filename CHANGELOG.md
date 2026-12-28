@@ -61,3 +61,5 @@
 - Sistemul v1 (agenți, arhitectura `02-AGENTS/`, postarea PB-CAR-01, testele agenților) mutat în `arhiva/v1/`, la cererea Andreei. Salvat textul ei `PROMPT-AI-SYSTEM-MANAGER.md`. Motiv: sistemul nou se face după acest prompt.
 - `JURNAL-ETAPE.md`: jurnal nou al etapelor din prompt, cu date și stări, la cererea Andreei.
 - Sistemul v2, după arhitectura aprobată de Andreea (manager + 4 agenți): arhitectură, reguli de conținut, flux, agenți și registru (DRAFT, în testare). Motiv: promptul AI System Manager.
+
+- Core System, Governance, testele vechi, planul vechi și manifestul mutate în `arhiva/v1/`, la cererea Andreei («fara ele»). `CLAUDE.md` actualizat.
