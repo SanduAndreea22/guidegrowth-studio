@@ -273,7 +273,9 @@ Brandul original se numește doar generic; numele autorului nu se folosește în
 - Numele sau brandul Dana.DigitalMom în reclame, fără acord scris [L p.5]
 
 ### H.5. Promisiuni comerciale interzise
-- Venit sigur, câștiguri, sursă de venit „sigură și scalabilă”, vânzări garantate, revânzare fără efort, rezultate „chiar dacă pornești de la zero”
+- Venit sigur, câștiguri garantate, sursă de venit „sigură și scalabilă”, vânzări garantate, revânzare fără efort, rezultate „chiar dacă pornești de la zero”
+- Afirmații că metoda aduce venituri: numai cu dovezi verificabile și context (CS-005 §5.3)
+- Rezultate reale din comunitate: numai autentice, documentate, cu permisiune, cu context și fără generalizare (CS-005 §9). Pentru acest pachet nu există în proiect niciun rezultat documentat
 
 ## I. Informații lipsă
 1. Prețul de achiziție.

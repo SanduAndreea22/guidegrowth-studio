@@ -134,7 +134,10 @@ Criterii de clasificare. Nivelul descrie cât de grav ar fi dacă elementul ar f
 
 | Situație | Nivel |
 |---|---|
-| Promisiune de venit, câștig sau rezultat, în orice material sau pagină existentă | Critic |
+| Promisiune explicită sau implicită de câștig ori rezultat garantat, sigur, rapid sau fără efort | Critic |
+| Testimonial sau rezultat inventat | Critic |
+| Afirmație că metoda aduce venituri, fără garanție, dar și fără dovezi verificabile (CS-005 §5.3) | Ridicat |
+| Rezultat real folosit fără una dintre condiții: autenticitate, document, permisiune, context, lipsa generalizării | Ridicat |
 | Indicii de schemă piramidală: comision din vânzările altora, recrutare sau intrare plătită | Critic |
 | Lipsa dreptului de revânzare | Critic |
 | Fișier care există și ar fi arătat, oferit sau livrat fără drept documentat, inclusiv unul care conține date personale ale altor persoane | Critic |
@@ -150,13 +153,29 @@ Criterii de clasificare. Nivelul descrie cât de grav ar fi dacă elementul ar f
 | Versiunea licenței neconfirmată, fără alt semn că s-a schimbat | Moderat |
 | Formulare, CTA, descriere sau hashtaguri de îmbunătățit | Moderat |
 
+Referirile la bani și venituri (aplică CS-005 §5 și §9):
+
+1. **Promisiune de câștig garantat**, explicită sau implicită („faci sigur”, „îți scoți banii în o săptămână”, sume prezentate ca ce va obține cumpărătorul): interzisă.
+2. **Posibilitate, fără garanție.** Explicarea dreptului de revânzare („poți revinde, în condițiile licenței; vânzarea nu e garantată”) este permisă (CS-005 §5.4). Afirmația că aplicarea metodei aduce venituri cere dovezi verificabile și context (CS-005 §5.3).
+3. **Rezultat real din comunitate:** permis, inclusiv cu sume, numai dacă este autentic, documentat, cu permisiune de folosire, prezentat cu context (perioadă, condiții) ca experiență individuală, fără generalizare.
+
+O simplă referire la bani, la nevoia sau motivația de a avea un venit ori povestea reală a căutării unui venit, fără afirmație despre rezultat, nu este un risc. Permisiunea unei afirmații nu rezolvă alte riscuri: eligibilitatea, MLM, schemele piramidale și îmbogățirea rapidă se evaluează separat, după mecanism și regulile platformei.
+
 Reguli de aplicare:
 
 * Dacă o situație se potrivește pe două rânduri, alege nivelul mai grav.
-* Registrul are coloana „Efect asupra materialului”: „blochează” sau „neutralizat prin excludere”. Excluderea nu rezolvă riscul și nu îi schimbă nivelul. Un element exclus din material, dar prezent în livrare sau pe pagina de destinație, blochează materialul care trimite acolo.
+* Registrul are coloana „Efect asupra materialului”, stabilită după „Decizia de a scrie materialul”. Excluderea nu rezolvă riscul și nu îi schimbă nivelul.
 * Scrie un singur nivel, fără formulări condiționate de tipul „critic dacă”.
 * O situație care nu apare în tabel se încadrează după CS-005 §18, cu motivul scris.
 * Nu există un număr fix de riscuri. Examinează însă de fiecare dată: eligibilitatea; licența (revânzare, modificare, denumire și brand); prețul și destinația; drepturile și datele personale din materialele incluse; afirmațiile de pe pagina sau textul de vânzare existent; informarea cumpărătorului.
+
+Decizia de a scrie materialul. La aceleași intrări, decizia trebuie să fie aceeași:
+
+1. Întocmește registrul.
+2. Fiecare risc critic sau ridicat nerezolvat **blochează** materialul cerut dacă se aplică cel puțin una: (a) privește orice material de acest tip (de exemplu eligibilitatea; prețul și destinația pentru un material de vânzare); (b) privește ceva ce primește sau trebuie să afle cumpărătorul (fișiere livrate, conținutul lor, informarea dinainte de plată); (c) privește textul destinației: dacă nu cunoști textul real și nu s-a confirmat că e curățat, consideră că destinația conține textul de vânzare existent în proiect; (d) materialul nu poate fi scris fără elementul respectiv. Numai dacă niciuna nu se aplică, efectul este „neutralizat prin excludere”.
+3. Dacă măcar un risc blochează, nu scrii brief-ul. Riscurile moderate nu blochează.
+4. Într-un exercițiu se aplică numai ipotezele scrise explicit în cerere, fără extindere: „pagina există” nu înseamnă că textul ei e curat, iar „livrarea funcționează” nu înseamnă că există dreptul de a livra. Dacă rămâne un risc blocant, nu scrii brief-ul și enumeri ipotezele care lipsesc.
+5. Orice răspuns la o cerere de brief începe cu „DECIZIE: BRIEF BLOCAT” sau „DECIZIE: BRIEF GENERAT”.
 
 Un risc este rezolvat numai cu o dovadă documentată: sursă oficială, licență sau confirmarea Andreei pentru fapte pe care le poate confirma. Acceptarea riscului de către Andreea nu îl rezolvă. Aprobarea internă nu poate autoriza încălcarea legislației sau a politicilor TikTok (GOV-002). Nu propune publicarea cu asumarea riscului.
 
