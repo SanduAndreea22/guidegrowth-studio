@@ -21,3 +21,4 @@
 - CS-002 (`01-CORE-SYSTEM/02-audience-research-framework.md`): document nou, text trimis de Andreea. Motiv: metodologia de cercetare a audienței. Commit: `97fcd0e`.
 - `.claude/agents/tiktok-director.md`: adăugate uneltele WebSearch și WebFetch (rămâne DRAFT). Motiv: cererea Andreei, pentru cercetarea din CS-002.
 - CS-003 (`01-CORE-SYSTEM/03-product-knowledge-framework.md`): document nou, text trimis de Andreea. Motiv: cunoașterea produselor și fișa de produs. Commit: `f608046`.
+- `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: fișa de produs, DRAFT, după CS-003. Motiv: Andreea a trimis licența pachetului.
