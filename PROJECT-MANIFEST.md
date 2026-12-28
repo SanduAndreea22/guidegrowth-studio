@@ -9,13 +9,13 @@
 | GOV-004 | `00-GOVERNANCE/file-management-rules.md` | VERIFIED | 27.12.2026 | `8f6dbbd` |
 | GOV-005 | `00-GOVERNANCE/version-control.md` | VERIFIED | 27.12.2026 | `8f6dbbd` |
 | — | `CLAUDE.md` | VERIFIED | 27.12.2026 | `8f6dbbd` |
-| — | `.claude/agents/tiktok-director.md` | APPROVED | 28.12.2026 | — |
+| — | `.claude/agents/tiktok-director.md` | VERIFIED | 28.12.2026 | `a8968d3` |
 | — | `.claude/agents/tiktok-copywriter.md` | VERIFIED | 28.12.2026 | `7c51bed` |
 | — | `.claude/agents/muse-tiktok.md` | VERIFIED | 28.12.2026 | `7c51bed` |
 | CS-001 | `01-CORE-SYSTEM/01-brand-identity.md` | VERIFIED | 28.12.2026 | `3f82551` |
 | CS-002 | `01-CORE-SYSTEM/02-audience-research-framework.md` | VERIFIED | 28.12.2026 | `3f82551` |
 | CS-003 | `01-CORE-SYSTEM/03-product-knowledge-framework.md` | VERIFIED | 28.12.2026 | `3f82551` |
-| — | `04-PRODUCTS/product-profiles/pachet-business-fisa.md` | APPROVED | 28.12.2026 | — |
+| — | `04-PRODUCTS/product-profiles/pachet-business-fisa.md` | VERIFIED | 28.12.2026 | `a8968d3` |
 | — | `06-TESTING/test-plan.md` | VERIFIED | 28.12.2026 | `8e55ce9` |
 | CS-004 | `01-CORE-SYSTEM/04-editorial-guidelines.md` | VERIFIED | 28.12.2026 | `3f82551` |
 | CS-005 | `01-CORE-SYSTEM/05-tiktok-policies.md` | VERIFIED | 28.12.2026 | `e94e91d` |
