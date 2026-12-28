@@ -196,7 +196,9 @@ Se aplică provizoriu regula mai restrictivă (CS-003 §3.5), până la clarific
 
 ## F. Informații comerciale
 - Preț de achiziție: UNKNOWN
-- Preț de vânzare al Andreei: UNKNOWN (nu poate fi sub 64,99 € [L p.5])
+- Preț de vânzare al Andreei: 70 € [A]
+- Preț cu reducere: 64,99 € [A], egal cu minimul licenței; nu se poate coborî mai jos [L p.5]
+- Prezentarea ca „reducere” în reclame: **NEVERIFICATĂ** (depinde de faptul că 70 € a fost preț practicat efectiv)
 - Preț minim de revânzare: 64,99 € [L p.5]
 - Condiții de achiziție: dovada de la procesatorul de plăți [L p.1]
 - Modalitate de livrare: UNKNOWN (videoclipurile arată configurarea unui magazin Stan Store [F], dar nu dovedesc ce folosește Andreea)
@@ -246,7 +248,7 @@ Brandul original se numește doar generic; numele autorului nu se folosește în
 - Venit sigur, câștiguri, sursă de venit „sigură și scalabilă”, vânzări garantate, revânzare fără efort, rezultate „chiar dacă pornești de la zero”
 
 ## I. Informații lipsă
-1. Prețul de achiziție și prețul de vânzare.
+1. Prețul de achiziție.
 2. Procesatorul de plăți și modul de livrare.
 3. Dreptul de revânzare a videoclipurilor și situația datelor personale din ele.
 4. „6000 Faceless Videos”, grupul de suport și bonusul.
@@ -265,4 +267,4 @@ Brandul original se numește doar generic; numele autorului nu se folosește în
 | [LM] | Licența „Pachet Marketing” din folderul Pachete SMART | Contradicția 6 |
 | [F] | Folderul cu fișierele pachetului | Formate, număr de pagini, durate |
 | [V] | `04-PRODUCTS/product-profiles/pachet-business.md` | Modul de prezentare; nu dovedește drepturi sau rezultate |
-| [A] | Confirmările Andreei: promovarea se adresează celor care vor să revândă; are dovada achiziției, cu condițiile cerute de licență | Orientarea de promovare; dovada achiziției |
+| [A] | Confirmările Andreei: promovarea se adresează celor care vor să revândă; are dovada achiziției, cu condițiile cerute de licență; prețul 70 €, cu reducere 64,99 € | Orientarea de promovare; dovada achiziției; prețul |

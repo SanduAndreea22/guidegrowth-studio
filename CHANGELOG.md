@@ -44,3 +44,4 @@
 - `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: consemnată confirmarea Andreei că are dovada achiziției (document neverificat); fișa rămâne DRAFT.
 - `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: Andreea confirmă că dovada achiziției are numele complet, data și emitentul cerute; fișa rămâne DRAFT.
 - `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: fișa completată din folderul pachetului (într-o altă sesiune), trimisă și aprobată de Andreea; readăugată confirmarea dovezii de achiziție. Datele din ghiduri, listă, folder și licența Marketing nu au fost reverificate de Claude Code. Motiv: aprobarea Andreei. Commit: `b357875`.
+- `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: adăugat prețul de vânzare (70 €) și prețul cu reducere (64,99 €). Motiv: confirmarea Andreei.
