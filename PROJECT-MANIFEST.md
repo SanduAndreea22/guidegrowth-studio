@@ -31,3 +31,4 @@
 | AG-003 | `arhiva/v1/02-AGENTS/tiktok-copywriter-reference.md` | ARHIVAT | 28.12.2026 | `9922998` |
 | AG-004 | `arhiva/v1/02-AGENTS/muse-tiktok-reference.md` | ARHIVAT | 28.12.2026 | `7c51bed` |
 | — | `PROMPT-AI-SYSTEM-MANAGER.md` | DRAFT | — | — |
+| — | `JURNAL-ETAPE.md` | DRAFT | — | — |
