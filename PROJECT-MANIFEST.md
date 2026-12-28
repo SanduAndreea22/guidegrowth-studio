@@ -17,3 +17,4 @@
 | CS-003 | `01-CORE-SYSTEM/03-product-knowledge-framework.md` | VERIFIED | 28.12.2026 | `f608046` |
 | — | `04-PRODUCTS/product-profiles/pachet-business-fisa.md` | DRAFT | — | — |
 | CS-004 | `01-CORE-SYSTEM/04-editorial-guidelines.md` | VERIFIED | 28.12.2026 | `b023d8a` |
+| CS-005 | `01-CORE-SYSTEM/05-tiktok-policies.md` | APPROVED | 28.12.2026 | — |
