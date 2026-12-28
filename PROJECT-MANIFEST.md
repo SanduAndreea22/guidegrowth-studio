@@ -14,4 +14,4 @@
 | — | `.claude/agents/muse-tiktok.md` | DRAFT | — | — |
 | CS-001 | `01-CORE-SYSTEM/01-brand-identity.md` | VERIFIED | 28.12.2026 | `7914e81` |
 | CS-002 | `01-CORE-SYSTEM/02-audience-research-framework.md` | VERIFIED | 28.12.2026 | `97fcd0e` |
-| CS-003 | `01-CORE-SYSTEM/03-product-knowledge-framework.md` | APPROVED | 28.12.2026 | — |
+| CS-003 | `01-CORE-SYSTEM/03-product-knowledge-framework.md` | VERIFIED | 28.12.2026 | `f608046` |
