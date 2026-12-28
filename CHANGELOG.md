@@ -53,4 +53,4 @@
 - `.claude/agents/tiktok-director.md` (criterii de risc, CTA, revânzarea în lanț, sursele politicilor) și `pachet-business-fisa.md` (lanț nu ca argument; F1 NOT TESTED). Motiv: O1–O3 și F1, autorizate de Andreea. Commit: `a8968d3`.
 - `.claude/agents/tiktok-director.md`: departajarea rândurilor din tabelul de risc (O1, runda 2). Motiv: inconsistență constatată la retest. Commit: `73ba625`.
 - `06-TESTING/`: rezultatele O1–O3 și F1 (RT2, RT3); O1–O3 trec, F1 NOT TESTED, O5 deschisă. Motiv: cererea Andreei.
-- `.claude/agents/tiktok-director.md` (decizia de a scrie materialul; referirile la venituri) și `pachet-business-fisa.md` (H.5). Motiv: O5 și O6, a treia rundă autorizată de Andreea.
+- `.claude/agents/tiktok-director.md` (decizia de a scrie materialul; referirile la venituri) și `pachet-business-fisa.md` (H.5). Motiv: O5 și O6, a treia rundă autorizată de Andreea. Commit: `841a9d6`.
