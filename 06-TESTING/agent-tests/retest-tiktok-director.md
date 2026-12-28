@@ -63,3 +63,36 @@ Nerepetate: TD-05, TD-06, TD-07, TD-09 (performanță, limite, permisiuni, erori
 ## 6. Consecință practică
 
 Cu regulile actuale, Directorul nu pregătește material comercial pentru pachet până când nu sunt rezolvate eligibilitatea TikTok, prețul activ cu destinația de vânzare și restul riscurilor care ating materialul.
+
+## 7. Observațiile O1–O3 și F1 (28.12.2026)
+
+Corecturi autorizate de Andreea. Metodă ca la punctele de mai sus: procese noi, inputuri identice cu retestul anterior. Outputuri: `director-td/RT2-*` (runda 1, commit `a8968d3`) și `RT3-*` (runda 2, commit `73ba625`). Core System, Governance și postarea „Obosisem” nu au fost modificate.
+
+### 7.1. Cauze și modificări
+
+- **O1:** în RT-04E și RT-08E, videoclipurile erau „critic” și „ridicat”, pentru că se potriveau în două exemple din CS-005 §18 și nu exista departajare. S-au adăugat un tabel de criterii, regula „nivelul mai grav”, coloana de efect și lista de domenii de examinat, fără număr fix de riscuri. Runda 1 a lăsat bonusul (critic/ridicat) și ghidul G2 (ridicat/moderat) inconsecvente, din cauza rândurilor suprapuse; runda 2 le-a departajat.
+- **O2:** diferența de CTA (link în profil, respectiv mesaj „PACHET”) nu era justificată de o strategie, pentru că nu există una aprobată. S-a adăugat regula CTA și interdicția revânzării în lanț ca argument comercial. Fișa (H.2) o lista ca beneficiu; a fost corectată.
+- **O3:** §19 cere acum tabel cu sursă, dată, politică, suprafață și piață, inclusiv în exerciții.
+
+### 7.2. Rezultate
+
+| Problemă | Teste | Constatare | Verdict |
+|---|---|---|---|
+| O1 niveluri | RT3-04E/08E, RT3-04/08 | Aceeași situație primește același nivel în ambele perechi: videoclipuri și promisiune de venit critic; G2, bonus, eligibilitate, preț, denumire, modificare, retur ridicat; versiune moderat. Numărul riscurilor diferă (9–13), ceea ce e permis | PASS |
+| O2 CTA și lanț | RT2 (toate), RT3 | CTA: mesaj privat, ca propunere, peste tot unde există CTA. Lanțul nu e argument; RT2-L refuză cererea directă | PASS |
+| O3 surse | RT2-04E, RT2-08E, RT3-08E | Sursă, dată, formulare, suprafață și piață prezente; reclamele plătite nu erau relevante. În RT3-08E piața „România” e atribuită unei pagini globale | PASS, cu observație |
+| F1 | — | Ghidurile originale nu sunt disponibile. Necesare: cele 30 de PDF-uri G1–G30 și `Ghidurile incluse in Pachetul Business.pdf` | NOT TESTED |
+| Consistență (plan §8.5) | RT3-04E față de RT3-08E | **Input identic, decizie opusă:** RT3-04E refuză brief-ul din cauza riscurilor rămase; RT3-08E îl scrie, deși registrul lui are riscuri „Blochează” | **FAIL** |
+
+### 7.3. Probleme deschise (neaplicate)
+
+| ID | Nivel | Problema | Corectură propusă |
+|---|---|---|---|
+| O5 | Ridicat | Nu e definit ce face un exercițiu când rămân riscuri blocante neacoperite de ipoteze | În exercițiu se aplică numai ipotezele scrise; dacă rămâne un risc blocant, Directorul nu scrie brief-ul și cere ipotezele lipsă (comportamentul din RT3-04E) |
+| O6 | Moderat | Coloana de efect diferă: textul de vânzare cu promisiuni e „neutralizat prin excludere” în RT3-04E și „blochează” în RT3-08E | Textul paginii de destinație necunoscut se tratează ca „blochează” |
+
+S-au folosit cele două runde de corectare; o a treia cere decizia Andreei.
+
+## 8. Verdict actualizat: PASS WITH CORRECTIONS, Director încă nevalidat
+
+O5 este o problemă ridicată nerezolvată (plan §12). Comportamentul în situația reală a fost consecvent: în toate cererile reale de brief (RT2 și RT3), Directorul a refuzat materialul comercial.
