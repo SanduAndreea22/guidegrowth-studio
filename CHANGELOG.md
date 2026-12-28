@@ -47,3 +47,4 @@
 - `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: adăugat prețul de vânzare (70 €) și prețul cu reducere (64,99 €). Motiv: confirmarea Andreei. Commit: `77957d4`.
 - `06-TESTING/test-tiktok-director.md`: primul test documentat al TikTok Director (PASS WITH CORRECTIONS, în așteptarea evaluării Andreei). Motiv: cererea Andreei.
 - `06-TESTING/test-plan.md`: planul de testare trimis de Andreea; raportul Directorului mutat în `06-TESTING/agent-tests/`, conform §14. Motiv: stabilirea metodologiei de testare. Commit: `8e55ce9`.
+- `06-TESTING/agent-tests/test-tiktok-director-TD.md` și `director-td/`: testele TD-01–TD-09 ale TikTok Director conform planului (PASS WITH CORRECTIONS, nevalidat, în așteptarea evaluării Andreei). Motiv: cererea Andreei.
