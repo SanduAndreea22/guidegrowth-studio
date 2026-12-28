@@ -12,4 +12,4 @@
 | — | `.claude/agents/tiktok-director.md` | DRAFT | — | — |
 | — | `.claude/agents/tiktok-copywriter.md` | DRAFT | — | — |
 | — | `.claude/agents/muse-tiktok.md` | DRAFT | — | — |
-| CS-001 | `01-CORE-SYSTEM/01-brand-identity.md` | APPROVED | 28.12.2026 | — |
+| CS-001 | `01-CORE-SYSTEM/01-brand-identity.md` | VERIFIED | 28.12.2026 | `7914e81` |
