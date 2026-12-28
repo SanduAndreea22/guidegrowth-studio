@@ -21,6 +21,7 @@ Informațiile UNKNOWN și NEVERIFICAT nu se folosesc în comunicarea publică.
 Clasificare (CS-003 §6): **Categoria A**, produs cu drept de revânzare, pentru pachetul de 30 de ghiduri [L p.1, p.4]. Dreptul depinde de dovada achiziției (vezi E).
 
 ## A. Identificare
+- Cod intern pentru identificatori: PB (convenție internă, nu vine din licență)
 - Cod produs: UNKNOWN (codul PLR-CERT-DDM-BUS-V2.0 identifică licența, nu produsul [L p.1])
 - Denumire: Pachetul BUSINESS (30 de Ghiduri) [L p.1]
 - Categorie: pachet de ghiduri digitale despre antreprenoriat online, branding, marketing, vânzări, social media și organizare [F] [Lista p.1]
@@ -116,6 +117,27 @@ Licența pachetului nu le descrie. Dreptul de a le revinde: **UNKNOWN**.
 - Idei de conținut, întrebări și răspunsuri, sprijin moral: NEVERIFICAT [V]
 - **Contradicție de clarificat:** textul de vânzare promite suport extins [V]; licența spune că suportul acoperă numai licența, fără asistență tehnică sau consultanță de afaceri [L p.8].
 
+### B.5. Cunoștințe oferite
+Temele tratate, preluate din tabelul B.2 (titluri și capitole, cu paginile de acolo). Nu dovedesc calitatea sau utilitatea informațiilor.
+
+- Antreprenoriat: idee și nișă, ofertă, client ideal, plan de afaceri, testarea pieței, aspecte legale și fiscale [G1] [G3–G7]
+- Modele de venit online: marketing digital, network marketing, afiliere [G2]
+- Branding și strategie: identitate vizuală, brand personal, funnel, obiective SMART, analiză SWOT [G8–G12]
+- Marketing și vânzări: canale și conținut, psihologia vânzării, oferte, copywriting, pagini de vânzare, vânzare prin mesaje, negociere [G13–G19]
+- Social media: TikTok, Instagram, Facebook, Pinterest, YouTube, conținut viral [G20–G25]
+- Organizare și instrumente: site, platforme de vânzare, plăți, automatizări, gestionarea timpului [G26–G30]
+
+### B.6. Probleme abordate
+Formulate din titlurile și capitolele de la B.2. Arată ce întrebări tratează ghidurile, nu că le rezolvă.
+
+- Cum aleg ideea, nișa și clientul? [G3–G5]
+- Cum fac un plan și testez cererea înainte să investesc? [G6, G7]
+- Cum construiesc un brand și traseul de vânzare? [G8–G10]
+- Cum formulez oferta, textele și pagina de vânzare? [G15–G17]
+- Cum vând, răspund la obiecții și negociez? [G14, G18, G19]
+- Cum promovez pe rețele sociale? [G20–G25]
+- Cum aleg platforma, încasez și îmi organizez timpul? [G26–G30]
+
 ## C. Public țintă
 - Public principal (orientare de promovare): persoane care vor să cumpere pachetul ca să îl poată revinde [A]
 - Segmente secundare: antreprenori la început, freelanceri, profesori, mame (NEVERIFICAT) [V]
@@ -171,7 +193,9 @@ Profilul audienței se stabilește prin Audience Research.
 ### E.4. Reclame și numele autorului
 - Brandul Dana.DigitalMom nu se folosește și nu se asociază în materiale comerciale sau campanii fără acord scris [L p.5, p.12]
 - Sunt interzise reclamele și paginile de vânzare care sugerează afiliere, parteneriat sau autorie comună [L p.5]
-- Denumirea, designul vizual și elementele brandului nu se folosesc neautorizat [L p.5]
+- Formularea exactă, secțiunea „Protecția brandului” [L p.5]: „Orice utilizare neautorizată a denumirii, a designului vizual sau a elementelor asociate brandului constituie încălcare a drepturilor de proprietate intelectuală și atrage răspundere civilă și penală, conform legislației naționale și europene în vigoare.”
+- Licența nu precizează dacă „denumirea” include numele „Pachetul BUSINESS” sau numai brandul Dana.DigitalMom: **NECLAR**
+- **Restricție provizorie** (CS-003 §3.5): în videoclipuri, descrieri, hashtaguri și pagini publice nu se folosește denumirea „Pachetul BUSINESS”; se spune „pachet de 30 de ghiduri”. Rămâne până la răspunsul scris al autorului. Denumirea se folosește intern.
 
 ### E.5. Preț minim
 - Pachetul: **64,99 €** sau echivalentul în moneda locală, indiferent de context sau promoție [L p.5, p.6, p.11]
@@ -201,6 +225,7 @@ Se aplică provizoriu regula mai restrictivă (CS-003 §3.5), până la clarific
 - Prezentarea ca „reducere” în reclame: **NEVERIFICATĂ** (depinde de faptul că 70 € a fost preț practicat efectiv)
 - Preț minim de revânzare: 64,99 € [L p.5]
 - Condiții de achiziție: dovada de la procesatorul de plăți [L p.1]
+- Preț activ la destinație: **NECONFIRMAT** (destinația de vânzare nu este stabilită)
 - Modalitate de livrare: UNKNOWN (videoclipurile arată configurarea unui magazin Stan Store [F], dar nu dovedesc ce folosește Andreea)
 - Retur: licența declară nereturnabile produsele digitale cu drept de revânzare, cu informarea clientului, acordul lui explicit înainte de plată și livrare imediată [L p.13]. **NEVERIFICAT juridic.**
 
@@ -255,7 +280,9 @@ Brandul original se numește doar generic; numele autorului nu se folosește în
 5. Răspunsul autorului la contradicțiile din E.6.
 6. Acordul scris pentru numele autorului în reclame, dacă va fi nevoie.
 7. Confirmarea că V2.0 este licența în vigoare.
-8. Verificarea eligibilității pe TikTok (CS-005 §6): neefectuată.
+8. Eligibilitatea pe TikTok (CS-005 §6): **neconfirmată**. Verificată parțial la 28.12.2026 în testele TikTok Director: regulile oficiale interzic MLM și schemele de îmbogățire rapidă și nu numesc dreptul de revânzare.
+9. Prețul activ (70 € sau 64,99 €) și destinația de vânzare.
+10. Dacă „denumirea” din licență [L p.5] include numele produsului.
 
 ## J. Surse
 

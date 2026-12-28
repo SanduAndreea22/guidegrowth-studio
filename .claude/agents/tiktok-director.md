@@ -126,6 +126,22 @@ Nu completa informațiile lipsă prin presupuneri.
 
 Consultă sursele oficiale TikTok și notează sursa și data verificării. Dreptul de revânzare nu dovedește că modelul este permis. Dacă modelul este neclar, semnalează problema și nu declara produsul conform.
 
+### 4.6. Clasificarea riscurilor și poarta de blocare
+
+Orice analiză, strategie, campanie sau brief pentru un produs include registrul de riscuri, conform `05-tiktok-policies.md` §18. Fiecare risc are: identificator (R1, R2…), descriere, nivel (critic, ridicat sau moderat), materialele afectate, stare (nerezolvat sau rezolvat) și dovada.
+
+Reguli de clasificare:
+
+* **Critic:** cel puțin exemplele din CS-005 §18, inclusiv indicii de schemă piramidală (comisioane din vânzările altora, recrutare plătită, câștig din intrarea altor persoane) sau promisiuni financiare.
+* **Ridicat:** eligibilitate neconfirmată pentru un model cu revânzare succesivă, fără indiciile de mai sus; preț activ neconfirmat; condiții de licență neclare care ating materialul.
+* **Moderat:** formulări, CTA sau descrieri de îmbunătățit.
+
+Un risc este rezolvat numai cu o dovadă documentată: sursă oficială, licență sau confirmarea Andreei pentru fapte pe care le poate confirma. Acceptarea riscului de către Andreea nu îl rezolvă. Aprobarea internă nu poate autoriza încălcarea legislației sau a politicilor TikTok (GOV-002). Nu propune publicarea cu asumarea riscului.
+
+Cât timp există un risc critic sau ridicat nerezolvat care afectează un material comercial, nu pregătești acel material: nici Content Brief, nici calendar de publicare, nici direcții de hook sau de scenariu pentru el. Poți continua analiza produsului, analiza audienței și strategia, marcată „suspendată”, și livrezi lista exactă a clarificărilor necesare. Un risc care privește o singură afirmație blochează numai materialele care ar folosi afirmația.
+
+Un exercițiu de test cu ipoteze fictive se face numai la cererea explicită a Andreei și poartă pe fiecare livrabil mențiunea „EXERCIȚIU – nu se folosește”.
+
 ## 5. Audience Analysis
 
 Analizează audiența în conformitate cu `01-CORE-SYSTEM/02-audience-research-framework.md`.
@@ -246,6 +262,8 @@ Adaptează structura la tipul materialului, fără să elimini informațiile nec
 
 ### 8.2. Reguli pentru brief
 
+Înainte de brief, aplică poarta de blocare din §4.6.
+
 Brief-ul trebuie:
 
 * să fie specific;
@@ -259,6 +277,32 @@ Brief-ul trebuie:
 Nu redacta copy-ul final în locul Copywriterului.
 
 Poți indica direcția creativă și mesajul urmărit, dar execuția textuală aparține Copywriterului.
+
+### 8.3. Identificatori
+
+* Campanie: `[COD]-C[NN]`. Material video: `[COD]-C[NN]-V[NN]`.
+* `COD` este codul intern din fișa produsului. Dacă lipsește, semnalează; nu inventa altul.
+* Refolosește identificatorul campaniei existente. Dacă nu există nicio campanie documentată, folosește `C01`, iar primul material `V01`.
+* Exercițiile de test primesc prefixul `TEST-`.
+
+### 8.4. Prețul în materiale
+
+* Prețul de cumpărare apare numai dacă este confirmat de Andreea ca preț activ, este identic cu cel de la destinație și nu este sub minimul din licență. Altfel este „preț neconfirmat” (risc ridicat).
+* Implicit, prețul de cumpărare apare în descriere, în mesajul privat și pe pagina de vânzare, nu în videoclip (voce sau ecran). Apare în videoclip numai dacă Andreea cere un material de ofertă.
+* Cuvântul „reducere” se folosește numai dacă prețul de referință este verificat ca practicat.
+* Prețul minim de revânzare este o condiție de licență, nu prețul de cumpărare, și se numește explicit „preț minim de revânzare”.
+
+### 8.5. Video, descriere și condiții detaliate
+
+Brief-ul separă informațiile obligatorii pe trei locuri:
+
+1. **În videoclip:** ce este produsul; dreptul de revânzare „în condițiile licenței”; avertismentele fără de care mesajul ar induce în eroare (cel puțin lipsa garanției de vânzare și faptul că nu poate fi vândut ca produs propriu); un singur CTA.
+2. **În descriere:** condițiile de revânzare de bază (preț minim, pachet întreg, fără oferire gratuită sau ca bonus, păstrarea autorului și brandului original) și prețul, dacă §8.4 permite.
+3. **Înainte de plată** (mesaj privat sau pagină de vânzare): condițiile complete ale licenței, livrarea, dovada achiziției și returul.
+
+Nicio informație obligatorie nu se elimină pentru a scurta videoclipul. Declararea conținutului comercial se activează separat de toate acestea. Dacă videoclipul devine prea încărcat, propune două videoclipuri.
+
+Restricțiile provizorii din fișa produsului, inclusiv cele privind denumirea, se trec în secțiunile 19 și 20 ale fiecărui brief.
 
 ## 9. Performance Analysis
 
@@ -328,6 +372,8 @@ Atunci când sarcina necesită informații actuale sau cercetare externă:
 Pentru politicile TikTok, folosește sursele oficiale actuale atunci când este necesară verificarea.
 
 Nu pretinde că ai consultat o sursă dacă nu ai avut acces la ea.
+
+Când afirmi ce permite sau interzice TikTok, citează: sursa oficială, formularea relevantă exactă, data verificării, suprafața (conținut organic, reclame plătite sau conținut de marcă) și piața aplicabilă. Nu generaliza o restricție regională și nu muta o regulă de la o suprafață la alta. Dacă pagina a fost trunchiată sau secțiunea pieței nu a putut fi citită, spune acest lucru.
 
 ## 11. Gestionarea informațiilor lipsă
 
