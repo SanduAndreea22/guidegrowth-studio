@@ -23,4 +23,4 @@
 - CS-003 (`01-CORE-SYSTEM/03-product-knowledge-framework.md`): document nou, text trimis de Andreea. Motiv: cunoașterea produselor și fișa de produs. Commit: `f608046`.
 - `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: fișa de produs, DRAFT, după CS-003. Motiv: Andreea a trimis licența pachetului.
 - CS-004 (`01-CORE-SYSTEM/04-editorial-guidelines.md`): document nou, text trimis de Andreea. Motiv: regulile editoriale. Commit: `b023d8a`.
-- CS-005 (`01-CORE-SYSTEM/05-tiktok-policies.md`): document nou, text trimis de Andreea. Motiv: regulile de conformitate TikTok.
+- CS-005 (`01-CORE-SYSTEM/05-tiktok-policies.md`): document nou, text trimis de Andreea. Motiv: regulile de conformitate TikTok. Commit: `e94e91d`.
