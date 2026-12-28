@@ -63,3 +63,4 @@
 - Sistemul v2, după arhitectura aprobată de Andreea (manager + 4 agenți): arhitectură, reguli de conținut, flux, agenți și registru (DRAFT, în testare). Motiv: promptul AI System Manager.
 
 - Core System, Governance, testele vechi, planul vechi și manifestul mutate în `arhiva/v1/`, la cererea Andreei («fara ele»). `CLAUDE.md` actualizat.
+- Corecție: mutarea Core System și Governance din rândul de mai sus eșuase; este făcută acum. Structură nouă: fișă scurtă + skill pentru fiecare agent; agenții vechi în `.claude/agents-retrase/`.

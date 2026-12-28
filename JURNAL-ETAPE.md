@@ -19,3 +19,4 @@ Sursa: `PROMPT-AI-SYSTEM-MANAGER.md`, secțiunile 10 și 11. Stări: FĂCUT, PAR
 | 28.12.2026 | 10. Criteriile de verificare | FĂCUT | propunere |
 | 28.12.2026 | 11. Arhitectura prezentată pentru aprobare | FĂCUT | aprobată de Andreea |
 | 28.12.2026 | Implementarea și testarea | PARȚIAL | agenții și fișierele create; testul cu 21 de postări în curs |
+| 28.12.2026 | Structură fișă + skill, după modelul SageBeauty; agenții vechi în `.claude/agents-retrase/` | FĂCUT | agentul Content testat pe 2 postări; restul netestați în această formă |
