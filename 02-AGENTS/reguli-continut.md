@@ -4,6 +4,8 @@ Sursa: `PROMPT-AI-SYSTEM-MANAGER.md`, confirmările Andreei și fișa produsului
 
 ## Direcția
 - Nu descriem ghidul. Pornim de la problema omului și arătăm revânzarea ca soluție posibilă.
+- Fiecare postare, în afară de cele educaționale, duce de la problemă la soluție: poți cumpăra ghidurile și le poți revinde. CTA-ul duce spre o conversație despre asta.
+- Educaționalele (minimum 3 pe săptămână) rămân fără reclamă, dar pe teme legate de vânzarea de produse digitale: ce sunt, revânzarea, licența, promovarea, greșeli de începător.
 - Public: în primul rând femei cărora nu le mai ajung banii sau care vor un ban în plus.
 - Română firească, cu diacritice.
 
