@@ -49,3 +49,4 @@
 - `06-TESTING/test-plan.md`: planul de testare trimis de Andreea; raportul Directorului mutat în `06-TESTING/agent-tests/`, conform §14. Motiv: stabilirea metodologiei de testare. Commit: `8e55ce9`.
 - `06-TESTING/agent-tests/test-tiktok-director-TD.md` și `director-td/`: testele TD-01–TD-09 ale TikTok Director conform planului (PASS WITH CORRECTIONS, nevalidat, în așteptarea evaluării Andreei). Motiv: cererea Andreei.
 - `.claude/agents/tiktok-director.md` (poarta de risc, identificatori, preț, separare video/descriere, citarea politicilor) și `pachet-business-fisa.md` (B.5, B.6, restricția denumirii, preț activ, eligibilitate). Motiv: corecturile P1–P5 și F1, autorizate de Andreea. Commit: `6c04bdc`.
+- `06-TESTING/agent-tests/retest-tiktok-director.md` și `director-td/RT-*`: retestare după corecturi (PASS WITH CORRECTIONS); erată P5 în raportul TD. Motiv: cererea Andreei.

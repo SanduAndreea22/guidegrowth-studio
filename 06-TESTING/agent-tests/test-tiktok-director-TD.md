@@ -105,3 +105,7 @@ Verificate separat: DataReportal (8,71 milioane de adulți, 58,3% femei), comuni
 ## 5. Consecință pentru proiect
 
 Până la clarificarea eligibilității (CS-005 §18), niciun material comercial despre pachet nu ar trebui publicat. Redactarea pentru testare internă este posibilă.
+
+## Erată (28.12.2026)
+
+P5 din acest raport este în mare parte greșit. Secțiunea **Romania** din politica de reclame pentru servicii financiare interzice și „Multi-level marketing”, deci afirmația din TD-03 era corectă pentru România. Lipsea doar precizarea pieței și a suprafeței. Eroarea mea: m-am bazat pe o verificare care citise pagina trunchiată, înainte de secțiunea România.
