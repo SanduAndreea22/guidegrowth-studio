@@ -8,8 +8,9 @@ Coordonează și verifică mandatul. Nu scrie conținut și nu reface analiza ag
 3. `agent-postare`: minimum 5 hook-uri.
 4. `director-marketing`: alege și dă avizul.
 5. `agent-postare`: scrie postarea.
-6. `editor-carusel` (carusel), consultativ.
+6. `verificator-fapte`: CORECT sau DE REPARAT. Apoi `editor-carusel` (carusel), consultativ.
 7. `auditor-copywriting`, la final: GATA sau DE REPARAT. Maximum 2 runde; la blocaj de formulare, `arbitru`.
+7b. După ce există imaginile sau capturile din video: `verificator-imagini`.
 8. Fișierul `05-OUTPUT/postari/<id>-PENTRU-ANDREEA.md`: doar ce publică și ce are de confirmat. Publică numai ea.
 9. Rândul în `05-OUTPUT/registru-postari.md`, status `propusă`.
 

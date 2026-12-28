@@ -67,3 +67,4 @@
 - Echipă refăcută după modelul SageBeauty, la cererea Andreei («Fă-l ca SageBeauty»): 7 agenți, 2 skill-uri, prompt de postare, orchestrator, lista de greșeli.
 - `context/`: brand, audiență, ton, strategie, hashtaguri, plan, preferințe (după modelul SageBeauty).
 - PB-001, prima postare aprobată de Andreea, în `05-OUTPUT/postari/`; trecută în registru.
+- Adăugați `verificator-fapte` și `verificator-imagini`, la cererea Andreei («agenti cu verificari cu de toate»).
