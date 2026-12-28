@@ -43,3 +43,4 @@
 - `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: fișa refăcută după structura CS-003 §5, cu sursa la fiecare drept și contradicțiile din licență; rămâne DRAFT până la verificarea Andreei. Motiv: cererea Andreei.
 - `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: consemnată confirmarea Andreei că are dovada achiziției (document neverificat); fișa rămâne DRAFT.
 - `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: Andreea confirmă că dovada achiziției are numele complet, data și emitentul cerute; fișa rămâne DRAFT.
+- `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: fișa completată din folderul pachetului (într-o altă sesiune), trimisă și aprobată de Andreea; readăugată confirmarea dovezii de achiziție. Datele din ghiduri, listă, folder și licența Marketing nu au fost reverificate de Claude Code. Motiv: aprobarea Andreei.
