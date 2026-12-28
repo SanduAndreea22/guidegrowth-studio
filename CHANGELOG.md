@@ -29,4 +29,4 @@
 - CS-007 (`01-CORE-SYSTEM/07-campaign-framework.md`): document nou, text trimis de Andreea. Motiv: cadrul de campanie. Commit: `313a5c7`.
 - CS-008 (`01-CORE-SYSTEM/08-performance-analysis.md`): document nou, text trimis de Andreea. Motiv: analiza performanței; Core System complet. Commit: `593b6b9`.
 - CS-001, CS-002, CS-003, CS-004, CS-006, CS-007, CS-008: corecturile din auditul Core System (K1, I1–I5, M1–M3 și sugestiile pentru Core System), autorizate de Andreea. `PROJECT-MANIFEST.md`: scos rândul exemplului de voce din `05-OUTPUT/` (M4). `CHANGELOG.md`: completate commit-urile lipsă (M5). Motiv: coerența Core System înaintea agenților. Commit: `3f82551`.
-- `02-AGENTS/agent-architecture.md`: document nou, text trimis de Andreea. Motiv: arhitectura comună a celor trei agenți.
+- `02-AGENTS/agent-architecture.md`: document nou, text trimis de Andreea. Motiv: arhitectura comună a celor trei agenți. Commit: `4fdffd5`.

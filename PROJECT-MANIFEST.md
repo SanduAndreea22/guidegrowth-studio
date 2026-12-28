@@ -21,4 +21,4 @@
 | CS-006 | `01-CORE-SYSTEM/06-conversion-framework.md` | VERIFIED | 28.12.2026 | `3f82551` |
 | CS-007 | `01-CORE-SYSTEM/07-campaign-framework.md` | VERIFIED | 28.12.2026 | `3f82551` |
 | CS-008 | `01-CORE-SYSTEM/08-performance-analysis.md` | VERIFIED | 28.12.2026 | `3f82551` |
-| — | `02-AGENTS/agent-architecture.md` | APPROVED | 28.12.2026 | — |
+| — | `02-AGENTS/agent-architecture.md` | VERIFIED | 28.12.2026 | `4fdffd5` |
