@@ -15,7 +15,7 @@
 | CS-001 | `01-CORE-SYSTEM/01-brand-identity.md` | VERIFIED | 28.12.2026 | `3f82551` |
 | CS-002 | `01-CORE-SYSTEM/02-audience-research-framework.md` | VERIFIED | 28.12.2026 | `3f82551` |
 | CS-003 | `01-CORE-SYSTEM/03-product-knowledge-framework.md` | VERIFIED | 28.12.2026 | `3f82551` |
-| — | `04-PRODUCTS/product-profiles/pachet-business-fisa.md` | APPROVED | 28.12.2026 | — |
+| — | `04-PRODUCTS/product-profiles/pachet-business-fisa.md` | VERIFIED | 28.12.2026 | `77957d4` |
 | CS-004 | `01-CORE-SYSTEM/04-editorial-guidelines.md` | VERIFIED | 28.12.2026 | `3f82551` |
 | CS-005 | `01-CORE-SYSTEM/05-tiktok-policies.md` | VERIFIED | 28.12.2026 | `e94e91d` |
 | CS-006 | `01-CORE-SYSTEM/06-conversion-framework.md` | VERIFIED | 28.12.2026 | `3f82551` |
