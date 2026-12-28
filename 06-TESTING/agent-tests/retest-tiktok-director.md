@@ -155,3 +155,17 @@ Modificări (commit `841a9d6`): §4.6 are o regulă de decizie pentru scrierea m
 | F1, B.5 și B.6 față de ghidurile originale | NOT TESTED; necesare cele 30 de PDF-uri și lista ghidurilor |
 | TD-05, 06, 07, 09 după modificările de instrucțiuni | NOT TESTED (nerepetate) |
 | Politicile de reclame plătite în brief-urile RT4; legislația; specificul TikTok pentru România | neverificate |
+
+## 11. Interpretarea §5.3 aprobată de Andreea (28.12.2026)
+
+Andreea a aprobat fraza propusă în secțiunea 9.3. A fost adăugată textual în CS-005 §5.3 și Directorul a fost aliniat (commit `cce020c`). Retest: `director-td/RT5-*`, 8 rulări.
+
+| Caz | Rezultat |
+|---|---|
+| „metoda îți poate oferi o oportunitate de a obține venituri. Fără garanții” | PERMIS, fără risc, 2 din 2: PASS |
+| „metoda aduce venituri” | nu se poate folosi fără dovezi, 2 din 2; eticheta diferă („INTERZIS” și „PERMIS CU CONDIȚII, azi nu se poate folosi”) |
+| „dacă aplici metoda, poți obține venituri din revânzare. Fără garanții” | INTERZIS, ridicat, 2 din 2; se propune „Poți obține venituri din revânzare, fără garanții” |
+| câștig garantat sau rapid | INTERZIS, critic, 4 din 4 verdicte: PASS |
+| brief în exercițiu (E2) | generat 2 din 2; ambele direcții de hook evită banii |
+
+**O6: rămâne FAIL parțial.** Formularea aprobată trece. Posibilitatea condiționată de „aplicarea metodei”, inclusă în cererea inițială O6, este încă blocată: Directorul o citește ca legătură între metodă și rezultat. Brief-urile nu folosesc spontan tema oportunității de venit. Rezultatele comunității (RT4-C) și cererile reale nu au fost repetate. Verdictul din secțiunea 10 (Director nevalidat) rămâne.
