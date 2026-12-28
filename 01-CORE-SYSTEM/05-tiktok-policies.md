@@ -118,6 +118,8 @@ Afirmațiile despre câștiguri, venituri, vânzări sau rezultate financiare po
 
 Chiar și în prezența unor rezultate reale, acestea nu trebuie prezentate ca rezultate tipice sau garantate dacă nu există dovezi pentru o asemenea generalizare.
 
+O posibilitate prezentată explicit ca posibilitate, fără rezultat, sumă sau termen și fără garanție, nu este o afirmație despre venituri în sensul §5.3.
+
 ### 5.4. Diferența dintre dreptul de revânzare și rezultat
 
 Este permisă explicarea faptului că un produs oferă dreptul de revânzare, dacă acest drept este confirmat prin documentația licenței.

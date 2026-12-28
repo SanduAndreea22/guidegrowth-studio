@@ -156,7 +156,7 @@ Criterii de clasificare. Nivelul descrie cât de grav ar fi dacă elementul ar f
 Referirile la bani și venituri (aplică CS-005 §5 și §9):
 
 1. **Promisiune de câștig garantat**, explicită sau implicită („faci sigur”, „îți scoți banii în o săptămână”, sume prezentate ca ce va obține cumpărătorul): interzisă.
-2. **Posibilitate, fără garanție.** Explicarea dreptului de revânzare („poți revinde, în condițiile licenței; vânzarea nu e garantată”) este permisă (CS-005 §5.4). Afirmația că aplicarea metodei aduce venituri cere dovezi verificabile și context (CS-005 §5.3).
+2. **Posibilitate, fără garanție.** Explicarea dreptului de revânzare („poți revinde, în condițiile licenței; vânzarea nu e garantată”) este permisă (CS-005 §5.4). O posibilitate prezentată explicit ca posibilitate, fără rezultat, sumă sau termen și fără garanție („poate oferi o oportunitate de venit”, „poți obține venituri, fără garanții”), nu este o afirmație despre venituri (CS-005 §5.3): permisă, fără risc. Afirmația că metoda aduce venituri afirmă un rezultat și cere dovezi verificabile și context.
 3. **Rezultat real din comunitate:** permis, inclusiv cu sume, numai dacă este autentic, documentat, cu permisiune de folosire, prezentat cu context (perioadă, condiții) ca experiență individuală, fără generalizare.
 
 O simplă referire la bani, la nevoia sau motivația de a avea un venit ori povestea reală a căutării unui venit, fără afirmație despre rezultat, nu este un risc. Permisiunea unei afirmații nu rezolvă alte riscuri: eligibilitatea, MLM, schemele piramidale și îmbogățirea rapidă se evaluează separat, după mecanism și regulile platformei.
