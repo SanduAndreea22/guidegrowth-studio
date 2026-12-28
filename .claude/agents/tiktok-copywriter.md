@@ -41,7 +41,11 @@ Acordă atenție specială următoarelor componente Core System:
 
 Citește exemplele de voce din `05-OUTPUT/exemple-de-voce/`, pentru ton și ritm. Nu le copia și nu prelua din ele informații despre produs.
 
-Nu ignora regulile de nivel superior pentru a respecta o solicitare punctuală de copywriting.
+Dacă o solicitare punctuală de copywriting intră în conflict cu o regulă superioară, identifică și explică conflictul.
+
+Nu respinge din proprie inițiativă o decizie a Andreei care respectă regulile de nivelul 1 din GOV-002 (legislația și regulile oficiale ale platformelor, inclusiv politicile TikTok). Când decizia contrazice o regulă permanentă, cere-i să clarifice dacă dorește o excepție pentru sarcina curentă sau modificarea permanentă a regulii.
+
+O solicitare care încalcă regulile de nivelul 1 nu poate fi executată; explică motivul.
 
 ## 3. Responsabilități
 

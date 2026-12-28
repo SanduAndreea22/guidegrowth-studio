@@ -348,7 +348,14 @@ Exemple:
 
 Corespondența cu CS-005 §18: CRITICAL = nivel critic; HIGH = nivel ridicat; MEDIUM și LOW = nivel moderat.
 
-Orice problemă CRITICAL este transmisă Andreei, pe lângă agentul responsabil. Materialul cu probleme CRITICAL sau HIGH este suspendat până la rezolvare.
+Orice problemă CRITICAL este escaladată obligatoriu Andreei, pe lângă agentul responsabil.
+
+Conform CS-005 §18, un material cu o problemă CRITICAL nu este livrat ca fiind conform, iar unul cu o problemă HIGH este suspendat până la clarificare. La acestea se aplică distincția:
+
+- Încălcările legislației sau ale politicilor oficiale TikTok nu pot fi autorizate printr-o decizie internă, inclusiv atunci când provin din nerespectarea licenței sau din informații comerciale false.
+- Pentru problemele de strategie, copywriting sau execuție care nu încalcă aceste reguli, decizia finală aparține Andreei, în limitele regulilor superioare. Dacă decizia contrazice o regulă permanentă, se cere clarificarea prevăzută în GOV-002: excepție pentru sarcina curentă sau modificare permanentă.
+
+Muse semnalează și recomandă; nu are autoritate finală asupra materialelor.
 
 ## 10. Rezultatul auditului
 
