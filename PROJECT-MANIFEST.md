@@ -13,3 +13,4 @@
 | — | `.claude/agents/tiktok-copywriter.md` | DRAFT | — | — |
 | — | `.claude/agents/muse-tiktok.md` | DRAFT | — | — |
 | CS-001 | `01-CORE-SYSTEM/01-brand-identity.md` | VERIFIED | 28.12.2026 | `7914e81` |
+| CS-002 | `01-CORE-SYSTEM/02-audience-research-framework.md` | APPROVED | 28.12.2026 | — |
