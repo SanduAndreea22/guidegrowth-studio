@@ -346,7 +346,7 @@ Pentru materialele comerciale, predarea include atenționarea privind activarea 
 
 Agenții nu își transmit direct livrabilele și nu văd conversația. Sesiunea principală Claude Code predă fiecărui agent, integral, materialele de care are nevoie: brief-ul, materialul, observațiile anterioare și numărul rundei de revizuire.
 
-Directorul și Muse nu au unelte de scriere; livrabilele lor sunt salvate de sesiunea principală în `05-OUTPUT/`. Copywriterul poate salva numai în `05-OUTPUT/`.
+Niciunul dintre cei trei agenți nu are unelte de scriere. Fiecare returnează rezultatul complet sesiunii principale, care salvează livrabilele în `05-OUTPUT/`.
 
 ## 9. Gestionarea rundelor de revizuire
 

@@ -10,7 +10,7 @@
 | GOV-005 | `00-GOVERNANCE/version-control.md` | VERIFIED | 27.12.2026 | `8f6dbbd` |
 | — | `CLAUDE.md` | VERIFIED | 27.12.2026 | `8f6dbbd` |
 | — | `.claude/agents/tiktok-director.md` | VERIFIED | 28.12.2026 | `9922998` |
-| — | `.claude/agents/tiktok-copywriter.md` | VERIFIED | 28.12.2026 | `9922998` |
+| — | `.claude/agents/tiktok-copywriter.md` | APPROVED | 28.12.2026 | — |
 | — | `.claude/agents/muse-tiktok.md` | VERIFIED | 28.12.2026 | `9922998` |
 | CS-001 | `01-CORE-SYSTEM/01-brand-identity.md` | VERIFIED | 28.12.2026 | `3f82551` |
 | CS-002 | `01-CORE-SYSTEM/02-audience-research-framework.md` | VERIFIED | 28.12.2026 | `3f82551` |
@@ -21,8 +21,7 @@
 | CS-006 | `01-CORE-SYSTEM/06-conversion-framework.md` | VERIFIED | 28.12.2026 | `3f82551` |
 | CS-007 | `01-CORE-SYSTEM/07-campaign-framework.md` | VERIFIED | 28.12.2026 | `3f82551` |
 | CS-008 | `01-CORE-SYSTEM/08-performance-analysis.md` | VERIFIED | 28.12.2026 | `3f82551` |
-| AG-001 | `02-AGENTS/agent-architecture.md` | VERIFIED | 28.12.2026 | `9922998` |
+| AG-001 | `02-AGENTS/agent-architecture.md` | APPROVED | 28.12.2026 | — |
 | AG-002 | `02-AGENTS/tiktok-director-reference.md` | VERIFIED | 28.12.2026 | `9922998` |
 | AG-003 | `02-AGENTS/tiktok-copywriter-reference.md` | VERIFIED | 28.12.2026 | `9922998` |
 | AG-004 | `02-AGENTS/muse-tiktok-reference.md` | VERIFIED | 28.12.2026 | `9922998` |
-| — | `.claude/hooks/limita-scriere-copywriter.py` | VERIFIED | 28.12.2026 | `9922998` |

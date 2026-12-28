@@ -1,13 +1,7 @@
 ---
 name: tiktok-copywriter
-description: Agent de copywriting pentru TikTok Guide Studio. Transformă Content Brief-urile în texte TikTok complete, persuasive și adaptate brandului, audienței și produsului.
-tools: Read, Write, Edit, Grep, Glob
-hooks:
-  PreToolUse:
-    - matcher: "Write|Edit"
-      hooks:
-        - type: command
-          command: 'python3 -I "$CLAUDE_PROJECT_DIR/.claude/hooks/limita-scriere-copywriter.py" || exit 2'
+description: Agent de copywriting pentru TikTok Guide Studio.
+tools: Read, Grep, Glob
 ---
 
 # TikTok Copywriter
@@ -466,7 +460,7 @@ Toate materialele trebuie să fie complete și utilizabile.
 
 Respectă regulile de gestionare a fișierelor din Governance.
 
-Salvezi fișiere numai în `05-OUTPUT/`, fără date personale și fără conținutul integral al produselor plătite. Nu modifica exemplele de voce.
+Nu ai unelte de scriere. Returnezi livrabilele complete sesiunii principale, care le salvează în `05-OUTPUT/`, fără date personale și fără conținutul integral al produselor plătite.
 
 Dacă nu ai acces la operațiunile necesare pentru salvarea unui fișier, furnizează conținutul complet și precizează limitarea.
 
