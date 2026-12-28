@@ -64,7 +64,7 @@ Profilul audienței se stabilește prin Audience Research.
 
 ## E. Drepturi de utilizare și revânzare
 
-**Condiție de bază:** licența cere dovada achiziției de la procesatorul de plăți, cu numele complet al cumpărătorului și data; în lipsa ei, drepturile sunt nule [L p.1]. Dacă Andreea are această dovadă: **UNKNOWN**.
+**Condiție de bază:** licența cere dovada achiziției de la procesatorul de plăți, cu numele complet al cumpărătorului și data; în lipsa ei, drepturile sunt nule [L p.1]. Andreea confirmă că are dovada, trimisă automat de platformă [A]. Documentul nu a fost verificat, deci prezența numelui complet, a datei și emiterea de către procesatorul de plăți sunt **NEVERIFICATE**. Dovada nu se salvează în repository.
 
 ### E.1. Revânzare
 - Există drept de revânzare? **Da** [L p.1]
@@ -164,7 +164,7 @@ A doua afirmație numește brandul original numai generic; numele autorului nu s
 - Venit sigur, câștiguri, sursă de venit „sigură și scalabilă”, vânzări garantate, revânzare fără efort, rezultate „chiar dacă pornești de la zero”.
 
 ## I. Informații lipsă
-1. Dovada achiziției pe numele Andreei.
+1. Verificarea dovezii achiziției: numele complet, data și emitentul.
 2. Prețul de achiziție și prețul de vânzare.
 3. Procesatorul de plăți și modul de livrare.
 4. Ghidurile integrale (conținut, format, limbă).
@@ -180,4 +180,4 @@ A doua afirmație numește brandul original numai generic; numele autorului nu s
 |---|---|---|
 | [L] | Licența „Pachet BUSINESS”, V2.0, 13.10.2025, emitent Dana.DigitalMom, cod PLR-CERT-DDM-BUS-V2.0; PDF de 13 pagini primit de la Andreea, nesalvat în repository. p.1–9 licența, p.10–12 anexele I–III, p.13 politica de retur. | Drepturi, restricții, preț minim, atribuire |
 | [V] | `04-PRODUCTS/product-profiles/pachet-business.md`, textul de vânzare trimis de Andreea | Modul de prezentare; nu dovedește drepturi, beneficii sau rezultate |
-| [A] | Confirmarea Andreei în conversația de lucru: promovarea se adresează celor care vor să revândă | Orientarea de promovare |
+| [A] | Confirmările Andreei în conversația de lucru: promovarea se adresează celor care vor să revândă; are dovada achiziției, trimisă automat de platformă | Orientarea de promovare; existența dovezii |
