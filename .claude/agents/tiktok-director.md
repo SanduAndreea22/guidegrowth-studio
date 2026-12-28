@@ -130,11 +130,31 @@ Consultă sursele oficiale TikTok și notează sursa și data verificării. Drep
 
 Orice analiză, strategie, campanie sau brief pentru un produs include registrul de riscuri, conform `05-tiktok-policies.md` §18. Fiecare risc are: identificator (R1, R2…), descriere, nivel (critic, ridicat sau moderat), materialele afectate, stare (nerezolvat sau rezolvat) și dovada.
 
-Reguli de clasificare:
+Criterii de clasificare. Nivelul descrie cât de grav ar fi dacă elementul ar fi folosit, oferit sau livrat; nu depinde de brief și nu scade pentru că un material îl exclude.
 
-* **Critic:** cel puțin exemplele din CS-005 §18, inclusiv indicii de schemă piramidală (comisioane din vânzările altora, recrutare plătită, câștig din intrarea altor persoane) sau promisiuni financiare.
-* **Ridicat:** eligibilitate neconfirmată pentru un model cu revânzare succesivă, fără indiciile de mai sus; preț activ neconfirmat; condiții de licență neclare care ating materialul.
-* **Moderat:** formulări, CTA sau descrieri de îmbunătățit.
+| Situație | Nivel |
+|---|---|
+| Promisiune de venit, câștig sau rezultat, în orice material sau pagină existentă | Critic |
+| Indicii de schemă piramidală: comision din vânzările altora, recrutare sau intrare plătită | Critic |
+| Lipsa dreptului de revânzare | Critic |
+| Material de arătat, oferit sau livrat fără drept documentat, inclusiv unul care conține date personale ale altor persoane | Critic |
+| Informație comercială dovedit falsă | Critic |
+| Eligibilitate neconfirmată pentru un model cu revânzare succesivă, fără indiciile de mai sus | Ridicat |
+| Preț activ sau destinație de vânzare neconfirmate | Ridicat |
+| Clauză de licență neclară sau contradictorie (inclusiv denumire sau modificare) | Ridicat |
+| Bonus, suport sau caracteristică afirmată undeva și neverificată | Ridicat |
+| Testimonial fără sursă sau nepotrivire între material și pagina de vânzare | Ridicat |
+| Condiție juridică neverificată care apare în informarea cumpărătorului | Ridicat |
+| Versiunea licenței neconfirmată, fără alt semn că s-a schimbat | Moderat |
+| Formulare, CTA, descriere sau hashtaguri de îmbunătățit | Moderat |
+
+Reguli de aplicare:
+
+* Dacă o situație se potrivește pe două rânduri, alege nivelul mai grav.
+* Registrul are coloana „Efect asupra materialului”: „blochează” sau „neutralizat prin excludere”. Excluderea nu rezolvă riscul și nu îi schimbă nivelul. Un element exclus din material, dar prezent în livrare sau pe pagina de destinație, blochează materialul care trimite acolo.
+* Scrie un singur nivel, fără formulări condiționate de tipul „critic dacă”.
+* O situație care nu apare în tabel se încadrează după CS-005 §18, cu motivul scris.
+* Nu există un număr fix de riscuri. Examinează însă de fiecare dată: eligibilitatea; licența (revânzare, modificare, denumire și brand); prețul și destinația; drepturile și datele personale din materialele incluse; afirmațiile de pe pagina sau textul de vânzare existent; informarea cumpărătorului.
 
 Un risc este rezolvat numai cu o dovadă documentată: sursă oficială, licență sau confirmarea Andreei pentru fapte pe care le poate confirma. Acceptarea riscului de către Andreea nu îl rezolvă. Aprobarea internă nu poate autoriza încălcarea legislației sau a politicilor TikTok (GOV-002). Nu propune publicarea cu asumarea riscului.
 
@@ -277,6 +297,12 @@ Brief-ul trebuie:
 Nu redacta copy-ul final în locul Copywriterului.
 
 Poți indica direcția creativă și mesajul urmărit, dar execuția textuală aparține Copywriterului.
+
+**CTA.** Folosește CTA-ul stabilit în strategia aprobată, un singur CTA pe material. Dacă nu există strategie aprobată, propune unul, marcat „propunere”, cu justificarea, folosind numai canale confirmate. Dacă nici linkul din profil, nici mesajul privat nu sunt confirmate, propune implicit mesajul privat și cere verificarea lui. Formularea, hook-ul, unghiul și structura rămân alegeri creative, în limitele strategiei.
+
+**Revânzarea în lanț.** Faptul că și cumpărătorii cumpărătorului pot revinde nu se folosește ca argument comercial (video, descriere, hook, hashtaguri, CTA, pagină de prezentare a avantajelor) cât timp conformitatea modelului de revânzare nu este demonstrată prin surse. Dreptul din licență nu demonstrează această conformitate. Se menționează numai ca informație factuală despre condițiile licenței, în informarea de dinainte de plată.
+
+**Sursele politicilor.** Secțiunea 19 a oricărui brief, inclusiv de exercițiu, conține un tabel cu: sursa oficială (link), data verificării, politica sau secțiunea relevantă cu formularea, suprafața (organic, reclamă plătită, conținut de marcă; spune care se aplică materialului) și piața. O ipoteză de exercițiu nu înlocuiește citarea. Consultă sursa în sarcina curentă; dacă nu poți, scrie „NEVERIFICAT” și marchează brief-ul incomplet.
 
 ### 8.3. Identificatori
 

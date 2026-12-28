@@ -118,6 +118,8 @@ Licența pachetului nu le descrie. Dreptul de a le revinde: **UNKNOWN**.
 - **Contradicție de clarificat:** textul de vânzare promite suport extins [V]; licența spune că suportul acoperă numai licența, fără asistență tehnică sau consultanță de afaceri [L p.8].
 
 ### B.5. Cunoștințe oferite
+Verificare față de ghidurile originale: **NOT TESTED** (pentru B.5 și B.6). Sunt necesare cele 30 de PDF-uri G1–G30 și lista ghidurilor.
+
 Temele tratate, preluate din tabelul B.2 (titluri și capitole, cu paginile de acolo). Nu dovedesc calitatea sau utilitatea informațiilor.
 
 - Antreprenoriat: idee și nișă, ofertă, client ideal, plan de afaceri, testarea pieței, aspecte legale și fiscale [G1] [G3–G7]
@@ -149,7 +151,7 @@ Formulate din titlurile și capitolele de la B.2. Arată ce întrebări trateaz�
 Profilul audienței se stabilește prin Audience Research.
 
 ## D. Beneficii și diferențiatori
-- Beneficii concrete: drept de revânzare, inclusiv succesivă [L p.4, p.10]; vânzare fără limită geografică [L p.2, p.10]
+- Beneficii concrete: drept de revânzare [L p.4, p.10] (pentru revânzarea în lanț vezi H.2); vânzare fără limită geografică [L p.2, p.10]
 - Beneficii din conținut: acoperă cele 5 teme de la B.2; unele ghiduri includ șabloane, fișe sau checklisturi [G13 p.33–37] [G18 p.11–12] [G19 p.10–19]. Utilitatea: NEVERIFICATĂ
 - Caracteristici relevante: 30 de ghiduri în română, format PDF [F]
 - Elemente distinctive: UNKNOWN
@@ -254,7 +256,8 @@ Ipoteze de lucru, neconfirmate prin cercetare.
 Brandul original se numește doar generic; numele autorului nu se folosește în reclame (E.4).
 
 ### H.2. Beneficii verificabile
-- Revânzare succesivă și fără limită geografică, în condițiile licenței [L p.2, p.4]
+- Revânzare fără limită geografică, în condițiile licenței [L p.2]
+- Revânzarea succesivă (în lanț) este permisă de licență [L p.4], dar **nu se folosește ca argument comercial** până când conformitatea modelului nu este demonstrată prin surse; se spune doar în informarea de dinainte de plată
 
 ### H.3. Necesită dovezi suplimentare
 - Calitatea și utilitatea ghidurilor
