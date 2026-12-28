@@ -19,3 +19,4 @@
 - `04-PRODUCTS/product-profiles/pachet-business.md`: profil nou, textul de vânzare trimis de Andreea. Motiv: testarea agenților.
 - CS-001 (`01-CORE-SYSTEM/01-brand-identity.md`): document nou, text trimis de Andreea. Motiv: identitatea brandului, primul document Core System. Commit: `7914e81`.
 - CS-002 (`01-CORE-SYSTEM/02-audience-research-framework.md`): document nou, text trimis de Andreea. Motiv: metodologia de cercetare a audienței. Commit: `97fcd0e`.
+- `.claude/agents/tiktok-director.md`: adăugate uneltele WebSearch și WebFetch (rămâne DRAFT). Motiv: cererea Andreei, pentru cercetarea din CS-002.
