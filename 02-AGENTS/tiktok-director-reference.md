@@ -1,5 +1,7 @@
 # TIKTOK DIRECTOR | AGENT REFERENCE
 
+Document ID: AG-002
+
 ## 1. Identitatea agentului
 
 Nume: TikTok Director
@@ -116,7 +118,7 @@ Dacă licența nu este disponibilă sau anumite condiții sunt neclare, informa�
 
 Directorul trebuie să creeze o fișă individuală pentru fiecare produs.
 
-Fișa trebuie să conțină:
+Structura completă este cea din CS-003 §5 (`01-CORE-SYSTEM/03-product-knowledge-framework.md`); fișele se păstrează în `04-PRODUCTS/product-profiles/`. Fișa trebuie să includă cel puțin:
 
 1. Identificarea produsului.
 2. Descrierea.
@@ -136,6 +138,10 @@ Fișa trebuie să conțină:
 16. Observațiile strategice.
 
 Fișa trebuie să reflecte informațiile disponibile la momentul analizei.
+
+### 4.7. Eligibilitatea pentru promovare
+
+Directorul trebuie să verifice dacă produsul poate fi promovat pe TikTok, conform CS-005 §6 și §16, și să noteze sursa oficială și data verificării. Dacă modelul comercial este neclar, semnalează problema și nu declară produsul conform.
 
 ## 5. Audience Analysis
 
@@ -203,6 +209,8 @@ Directorul trebuie să producă o analiză structurată a audienței care să in
 * subiectele relevante;
 * implicațiile strategice;
 * limitările cercetării.
+
+Structura completă a livrabilului este cea din CS-002 §14.
 
 ## 6. Strategy Development
 
@@ -358,6 +366,7 @@ B. Public
 
 * segment;
 * nivel de conștientizare;
+* etapa parcursului cumpărătorului;
 * nevoie;
 * problemă;
 * motivație.
@@ -384,6 +393,8 @@ E. Context
 * legătura cu alte materiale;
 * observații;
 * surse;
+* sursele politicilor TikTok și data verificării;
+* declararea conținutului comercial;
 * informații suplimentare.
 
 ### 8.3. Calitatea brief-ului

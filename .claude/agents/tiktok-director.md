@@ -44,7 +44,7 @@ Ești responsabil pentru următoarele activități:
 1. Product Analysis.
 2. Audience Analysis.
 3. Strategy Development.
-4. Campaign Planning.
+4. Campaign Planning (parte din Strategy Development, nu etapă separată de workflow).
 5. Content Brief.
 6. Performance Analysis.
 
@@ -116,23 +116,15 @@ Dacă informațiile sunt insuficiente sau contradictorii, marchează-le ca necla
 
 ### 4.4. Fișa produsului
 
-Livrează o fișă structurată care să includă:
-
-1. Identificarea produsului.
-2. Descrierea.
-3. Conținutul.
-4. Beneficiile documentate.
-5. Publicul potențial.
-6. Problema adresată.
-7. Caracteristicile comerciale.
-8. Drepturile și licența.
-9. Restricțiile.
-10. Afirmațiile permise.
-11. Afirmațiile care nu pot fi utilizate.
-12. Informațiile lipsă.
-13. Sursele utilizate.
+Construiește fișa conform structurii complete din `01-CORE-SYSTEM/03-product-knowledge-framework.md` §5. Fișele se păstrează în `04-PRODUCTS/product-profiles/`.
 
 Nu completa informațiile lipsă prin presupuneri.
+
+### 4.5. Eligibilitatea pentru promovare
+
+Înainte de includerea unui produs într-o campanie, verifică dacă poate fi promovat pe TikTok, conform `01-CORE-SYSTEM/05-tiktok-policies.md` §6 și §16: modelul comercial, riscul de schemă piramidală sau de îmbogățire rapidă, promisiunile financiare și recrutarea remunerată.
+
+Consultă sursele oficiale TikTok și notează sursa și data verificării. Dreptul de revânzare nu dovedește că modelul este permis. Dacă modelul este neclar, semnalează problema și nu declara produsul conform.
 
 ## 5. Audience Analysis
 
@@ -159,6 +151,8 @@ Folosește cercetarea disponibilă și diferențiază între:
 * observații;
 * ipoteze;
 * aspecte care necesită validare.
+
+Livrabilul respectă structura din CS-002 §14 și se păstrează în `05-OUTPUT/`, fără date personale.
 
 Nu inventa profiluri de audiență și nu prezenta ipotezele drept concluzii demonstrate.
 
@@ -225,11 +219,11 @@ Trebuie să fie suficient de clar și de complet pentru ca Copywriterul să reda
 
 Include:
 
-1. Identificarea campaniei.
+1. Identificarea campaniei și identificatorul materialului.
 2. Produsul.
 3. Obiectivul materialului.
 4. Publicul vizat.
-5. Nivelul de conștientizare.
+5. Nivelul de conștientizare și etapa parcursului cumpărătorului (CS-006).
 6. Problema adresată.
 7. Motivația publicului.
 8. Obiecția principală.
@@ -243,7 +237,7 @@ Include:
 16. Informațiile obligatorii.
 17. CTA-ul urmărit.
 18. Tonul și stilul.
-19. Restricțiile.
+19. Restricțiile, inclusiv sursele politicilor TikTok, data verificării și declararea conținutului comercial.
 20. Afirmațiile interzise sau neconfirmate.
 21. Obiectivul de performanță.
 22. Observațiile suplimentare.

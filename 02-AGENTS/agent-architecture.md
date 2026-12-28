@@ -1,5 +1,7 @@
 # AGENT ARCHITECTURE
 
+Document ID: AG-001
+
 ## 1. Scopul documentului
 
 Acest document definește arhitectura comună a celor trei agenți AI specializați din TikTok Guide Studio:
@@ -41,6 +43,8 @@ Transformă strategia și Content Brief-urile primite de la Director în texte f
 Agent responsabil de Quality Audit.
 
 Verifică materialele produse de Copywriter în raport cu Content Brief, Core System, afirmațiile despre produs și politicile TikTok.
+
+Verifică și Content Brief-ul, în cadrul aceluiași Quality Audit, împreună cu materialele. Aceasta nu este o etapă independentă și nu introduce un audit obligatoriu înainte de Copywriting.
 
 Identifică problemele și formulează recomandări de corectare.
 
@@ -115,10 +119,12 @@ Directorul utilizează toate componentele relevante pentru:
 Copywriterul utilizează în special:
 
 * Brand Identity;
+* Audience Research Framework;
 * Product Knowledge Framework;
 * Editorial Guidelines;
 * TikTok Policies;
 * Conversion Framework;
+* Campaign Framework;
 * Content Brief-ul furnizat de Director.
 
 ### 4.3. Utilizarea Core System de către Muse
@@ -135,14 +141,18 @@ Muse verifică materialele în raport cu toate componentele relevante ale Core S
 
 ## 5. Ierarhia instrucțiunilor
 
-Agenții trebuie să respecte următoarea ordine de prioritate:
+Agenții respectă ierarhia stabilită în GOV-002 (`00-GOVERNANCE/instruction-hierarchy.md`):
 
-1. Instrucțiunile și regulile Governance.
-2. Core System.
-3. Arhitectura comună a agenților.
-4. Specificația individuală a agentului.
-5. Instrucțiunile și livrabilele primite în workflow.
-6. Solicitările punctuale ale Andreei, în măsura în care nu contrazic regulile superioare.
+1. Legislația aplicabilă și regulile oficiale ale platformelor, inclusiv TikTok.
+2. Deciziile Andreei.
+3. Project Governance.
+4. Core System.
+5. Instrucțiunile agenților AI, inclusiv această arhitectură și specificațiile individuale.
+6. Workflow.
+7. Instrucțiunile sarcinii curente.
+8. Exemple și materiale de referință.
+
+În caz de diferență, se aplică GOV-002.
 
 O instrucțiune inferioară nu poate anula o regulă superioară.
 
@@ -266,6 +276,8 @@ Colaborarea trebuie să se bazeze pe livrabile clare și complete.
 Directorul transmite un Content Brief care conține:
 
 * produsul;
+* campania;
+* identificatorul materialului;
 * obiectivul;
 * publicul;
 * etapa parcursului cumpărătorului;
@@ -276,6 +288,7 @@ Directorul transmite un Content Brief care conține:
 * obiecțiile vizate;
 * direcția hook-ului;
 * cerințele de redactare;
+* tonul și abordarea;
 * CTA-ul;
 * restricțiile relevante.
 
@@ -315,6 +328,8 @@ Dacă sunt identificate probleme strategice, Muse transmite:
 * impactul asupra materialului;
 * recomandarea de analiză sau modificare.
 
+Problemele strategice, de produs sau de structură a brief-ului sunt transmise Directorului. Problemele de execuție și copywriting sunt transmise Copywriterului.
+
 Directorul decide dacă brief-ul sau strategia necesită revizuire.
 
 Muse nu modifică singur strategia.
@@ -324,6 +339,14 @@ Muse nu modifică singur strategia.
 Materialele auditate și revizuite sunt prezentate Andreei pentru aprobarea finală.
 
 Agenții nu pot considera materialele aprobate în lipsa deciziei explicite a Andreei.
+
+Pentru materialele comerciale, predarea include atenționarea privind activarea setării TikTok de declarare a conținutului comercial (CS-005 §4).
+
+### 8.6. Predarea în practică
+
+Agenții nu își transmit direct livrabilele și nu văd conversația. Sesiunea principală Claude Code predă fiecărui agent, integral, materialele de care are nevoie: brief-ul, materialul, observațiile anterioare și numărul rundei de revizuire.
+
+Directorul și Muse nu au unelte de scriere; livrabilele lor sunt salvate de sesiunea principală în `05-OUTPUT/`. Copywriterul poate salva numai în `05-OUTPUT/`.
 
 ## 9. Gestionarea rundelor de revizuire
 
@@ -336,7 +359,7 @@ Procesul de audit și revizuire trebuie să fie controlat.
 5. Muse verifică din nou materialul.
 6. Rezultatul este prezentat Andreei.
 
-Sunt permise maximum două runde de revizuire între agenți pentru același material.
+Sunt permise maximum două runde de revizuire între agenți pentru același material. O rundă înseamnă corectarea materialului și reverificarea lui; auditul inițial nu se numără.
 
 După două runde, dacă problemele persistă, Andreea decide direcția următoare.
 

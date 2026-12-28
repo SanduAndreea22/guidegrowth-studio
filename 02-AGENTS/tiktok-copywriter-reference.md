@@ -1,5 +1,7 @@
 # TIKTOK COPYWRITER | AGENT REFERENCE
 
+Document ID: AG-003
+
 ## 1. Identitatea agentului
 
 Nume: TikTok Copywriter
@@ -497,6 +499,8 @@ OBSERVAȚII
 * aspecte care necesită clarificare.
 
 Secțiunile care nu sunt solicitate sau necesare nu trebuie completate artificial.
+
+Pentru materialele comerciale, livrarea include obligatoriu atenționarea privind activarea setării TikTok de declarare a conținutului comercial (CS-005 §4). Livrabilul menționează identificatorul materialului din brief.
 
 ## 21. Limitele agentului
 
