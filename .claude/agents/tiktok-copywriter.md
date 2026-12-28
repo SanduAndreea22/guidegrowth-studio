@@ -1,7 +1,7 @@
 ---
 name: tiktok-copywriter
 description: Agent de copywriting pentru TikTok Guide Studio. Transformă Content Brief-urile în texte TikTok complete, persuasive și adaptate brandului, audienței și produsului.
-tools: Read, Grep, Glob
+tools: Read, Write, Edit, Grep, Glob
 ---
 
 # TikTok Copywriter

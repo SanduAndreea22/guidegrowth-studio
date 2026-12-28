@@ -36,3 +36,4 @@
 - `.claude/agents/tiktok-director.md`: definiția DRAFT înlocuită cu textul trimis de Andreea; corectată calea `02-CORE-SYSTEM/` în `01-CORE-SYSTEM/`; netestat. Motiv: configurarea TikTok Director. Commit: `976449e`.
 - `.claude/agents/tiktok-copywriter.md`: definiția DRAFT înlocuită cu textul trimis de Andreea; păstrată limita de unelte (Read, Grep, Glob); netestat. Motiv: configurarea TikTok Copywriter. Commit: `c8c245f`.
 - `.claude/agents/muse-tiktok.md`: definiția DRAFT înlocuită cu textul trimis de Andreea; netestat. Motiv: configurarea Muse TikTok. Commit: `6975ad3`.
+- `.claude/agents/tiktok-copywriter.md`: adăugate uneltele Write și Edit, în textul trimis de Andreea; netestat. Motiv: cererea Andreei.
