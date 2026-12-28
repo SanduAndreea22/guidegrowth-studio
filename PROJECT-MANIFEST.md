@@ -21,3 +21,4 @@
 | CS-006 | `01-CORE-SYSTEM/06-conversion-framework.md` | VERIFIED | 28.12.2026 | `8b351ac` |
 | — | `05-OUTPUT/exemple-de-voce/postare-obosisem.md` | VERIFIED | 28.12.2026 | `08594de` |
 | CS-007 | `01-CORE-SYSTEM/07-campaign-framework.md` | VERIFIED | 28.12.2026 | `313a5c7` |
+| CS-008 | `01-CORE-SYSTEM/08-performance-analysis.md` | APPROVED | 28.12.2026 | — |

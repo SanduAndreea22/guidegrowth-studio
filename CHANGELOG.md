@@ -27,3 +27,4 @@
 - CS-006 (`01-CORE-SYSTEM/06-conversion-framework.md`): document nou, text trimis de Andreea. Motiv: cadrul de conversie. Commit: `8b351ac`.
 - `05-OUTPUT/exemple-de-voce/postare-obosisem.md`: postarea Andreei, salvată ca exemplu de voce; `.claude/agents/tiktok-copywriter.md` (DRAFT) îl citește. Motiv: cererea Andreei.
 - CS-007 (`01-CORE-SYSTEM/07-campaign-framework.md`): document nou, text trimis de Andreea. Motiv: cadrul de campanie. Commit: `313a5c7`.
+- CS-008 (`01-CORE-SYSTEM/08-performance-analysis.md`): document nou, text trimis de Andreea. Motiv: analiza performanței; Core System complet.
