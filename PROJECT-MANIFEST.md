@@ -9,7 +9,7 @@
 | GOV-004 | `00-GOVERNANCE/file-management-rules.md` | VERIFIED | 27.12.2026 | `8f6dbbd` |
 | GOV-005 | `00-GOVERNANCE/version-control.md` | VERIFIED | 27.12.2026 | `8f6dbbd` |
 | — | `CLAUDE.md` | VERIFIED | 27.12.2026 | `8f6dbbd` |
-| — | `.claude/agents/tiktok-director.md` | APPROVED | 28.12.2026 | — |
+| — | `.claude/agents/tiktok-director.md` | VERIFIED | 28.12.2026 | `976449e` |
 | — | `.claude/agents/tiktok-copywriter.md` | DRAFT | — | — |
 | — | `.claude/agents/muse-tiktok.md` | DRAFT | — | — |
 | CS-001 | `01-CORE-SYSTEM/01-brand-identity.md` | VERIFIED | 28.12.2026 | `3f82551` |
