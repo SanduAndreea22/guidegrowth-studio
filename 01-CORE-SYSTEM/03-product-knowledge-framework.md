@@ -26,22 +26,37 @@ Muse TikTok verifică dacă materialele generate respectă informațiile din fi�
 
 ## 3. Sursele de informații
 
-Analiza unui produs poate utiliza:
+Analiza unui produs utilizează sursele de mai jos, în această ordine.
 
-* documentul integral al ghidului;
-* descrierea oficială a produsului;
-* pagina de vânzare;
-* documentația licenței;
-* condițiile de revânzare;
-* informațiile despre preț;
-* materialele comerciale furnizate de proprietară;
-* întrebările frecvente;
-* feedback-ul cumpărătorilor;
-* alte surse confirmate.
+### 3.1. Licența
+
+Versiunea oficială în vigoare a licenței și condițiile de revânzare ale produsului. Licența stabilește drepturile și restricțiile: revânzare, modificare, preț minim, distribuire, atribuire.
+
+### 3.2. Confirmările explicite ale Andreei
+
+Informațiile despre oferta proprie: prețul practicat, modul de livrare, bonusurile, disponibilitatea și produsele promovate. O confirmare a Andreei nu poate extinde drepturile acordate de licență. Pentru produsele create de Andreea, fără document de licență, drepturile sunt cele confirmate explicit de ea.
+
+### 3.3. Documentația produsului
+
+Documentul integral al ghidului și materialele explicative care îl însoțesc. Este sursa pentru conținutul, structura și caracteristicile produsului.
+
+### 3.4. Materialele comerciale
+
+Descrierea oficială, pagina de vânzare, materialele de promovare și întrebările frecvente. Ele arată cum este prezentat produsul, dar nu dovedesc singure un drept, un beneficiu sau un rezultat.
+
+Un text de vânzare păstrat ca atare este material comercial, nu informație verificată. Informațiile verificate se consemnează în fișa produsului, împreună cu sursa lor.
+
+Feedback-ul cumpărătorilor și alte surse pot semnala întrebări sau probleme, dar nu modifică informațiile de mai sus.
+
+### 3.5. Contradicții și informații neconfirmate
+
+* La o contradicție privind drepturile, prevalează licența.
+* La o contradicție în interiorul licenței, se aplică provizoriu regula mai restrictivă și se semnalează problema Andreei.
+* La o contradicție privind oferta proprie, prevalează confirmarea cea mai recentă a Andreei, în limitele licenței.
+* Informația fără sursă se marchează `UNKNOWN`, iar cea neverificată `NEVERIFICAT`.
+* Informațiile `UNKNOWN` sau `NEVERIFICAT` nu se folosesc în comunicarea publică.
 
 Agenții trebuie să identifice sursa informațiilor importante.
-
-Nu trebuie să considere o afirmație comercială drept fapt doar pentru că apare într-un material promoțional.
 
 ## 4. Procesul de analiză a produsului
 
@@ -100,6 +115,8 @@ Stabilește dacă produsul:
 
 Aceste informații trebuie preluate din documentația oficială a produsului.
 
+Drepturile, inclusiv cele de modificare, se stabilesc individual pentru fiecare produs, din licența lui. Condițiile unei licențe nu se aplică altui produs. Dacă licența lipsește sau nu permite o concluzie sigură, dreptul se marchează `NEVERIFICAT` și nu se comunică public.
+
 ### Pasul 5. Identificarea informațiilor lipsă
 
 Directorul trebuie să identifice orice informație necesară care nu este disponibilă sau nu poate fi verificată.
@@ -109,6 +126,8 @@ Nu completează informațiile prin presupuneri.
 ### Pasul 6. Crearea fișei produsului
 
 După analiză, Directorul generează fișa individuală, utilizând structura standard.
+
+Fișele de produs se păstrează în `04-PRODUCTS/product-profiles/`.
 
 ## 5. Structura fișei individuale de produs
 
@@ -162,6 +181,7 @@ Profilul final al audienței se dezvoltă împreună cu Audience Research.
 * Poate schimba conținutul?
 * Poate utiliza propriul brand?
 * Există restricții de distribuție?
+* Licența restricționează folosirea în reclame a numelui, brandului sau materialelor autorului original?
 * Există preț minim de revânzare?
 * Care este sursa condițiilor?
 

@@ -41,7 +41,8 @@ Agenții nu au voie să confunde identitatea sistemului intern cu identitatea br
 | Limba principală | Română |
 | Canal principal de promovare | TikTok |
 | Proprietara brandului | Andreea |
-| Numele comercial | Se preia din informațiile oficiale furnizate |
+| Numele comercial | ANDREEA S. \| PRODUSE DIGITALE |
+| Sistemul intern | DIGITAL GUIDE TIKTOK STUDIO |
 | Contul TikTok | Se preia din informațiile oficiale furnizate |
 | Alte canale comerciale | Se completează numai dacă sunt confirmate |
 
@@ -76,13 +77,14 @@ Există două categorii relevante:
 
 Aceste produse permit cumpărătorului să le revândă în condițiile stabilite prin licența sau documentația produsului.
 
-În cazul produselor cunoscute în prezent:
-- cumpărătorul poate revinde ghidul;
-- cumpărătorul nu are dreptul să modifice produsul;
-- produsul trebuie revândut în forma originală;
-- există un preț minim de revânzare.
+Drepturile și restricțiile pot fi diferite de la un produs la altul. Licența fiecărui produs se verifică individual, cel puțin pentru:
+- dreptul de revânzare;
+- dreptul de modificare și limitele lui;
+- elementele care trebuie păstrate, cum ar fi autorul, brandul, coperta sau mențiunile obligatorii;
+- prețul minim de revânzare, dacă există;
+- celelalte restricții de utilizare și distribuire.
 
-Condițiile exacte trebuie verificate individual pentru fiecare produs.
+Condițiile unui produs nu se aplică automat altui produs. Drepturile neconfirmate nu se comunică public.
 
 ### 5.2. Ghiduri fără drept de revânzare
 
@@ -98,6 +100,8 @@ Niciun agent nu poate presupune că un ghid oferă drepturi de revânzare doar p
 
 Caracteristicile și condițiile fiecărui produs trebuie preluate din fișa sa individuală.
 
+Produsele ale căror drepturi nu sunt clarificate sunt tratate conform CS-003 Product Knowledge Framework.
+
 ## 6. Poziționarea comercială
 
 Brandul activează în zona produselor digitale și a oportunităților comerciale asociate revânzării acestora.
@@ -106,7 +110,7 @@ Pentru produsele cu drept de revânzare, comunicarea poate pune accent pe:
 - accesul la un produs digital existent;
 - posibilitatea comercializării ulterioare;
 - existența unor condiții clare de revânzare;
-- faptul că produsul poate fi revândut fără a fi modificat;
+- drepturile de modificare și limitele lor, conform licenței produsului;
 - diferența dintre achiziționarea unui ghid pentru informațiile sale și achiziționarea unui ghid cu drepturi comerciale.
 
 Brandul nu trebuie poziționat ca o sursă de câștig garantat sau ca o metodă sigură de obținere a veniturilor.
@@ -165,6 +169,8 @@ Până la stabilirea acesteia, agenții trebuie să respecte următoarele caract
 Aceste caracteristici reprezintă cerințe minime de comunicare, nu o identitate creativă definitivă.
 
 Agenții nu trebuie să atribuie brandului o personalitate extravagantă, autoritară, luxoasă, amuzantă sau provocatoare fără o bază confirmată.
+
+Un exemplu de voce al proprietarei, cu rol informativ, se află în `05-OUTPUT/exemple-de-voce/postare-obosisem.md`. Exemplul nu constituie regulă și nu confirmă informații despre produse.
 
 ## 10. Vocea și tonul comunicării
 
@@ -301,6 +307,3 @@ Un material respectă identitatea brandului dacă:
 În cazul unui conflict între obiectivul de conversie și corectitudinea informațiilor, corectitudinea informațiilor are prioritate.
 
 **SFÂRȘIT DOCUMENT**
-
-* Brand comercial: ANDREEA S. | PRODUSE DIGITALE
-* Sistem intern: DIGITAL GUIDE TIKTOK STUDIO

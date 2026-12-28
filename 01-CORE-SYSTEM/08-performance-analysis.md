@@ -620,7 +620,7 @@ Nu se declară un câștigător fără date suficiente.
 
 ## 16. Raportul de performanță
 
-TikTok Director trebuie să poată genera un raport structurat.
+TikTok Director trebuie să poată genera un raport structurat. Aceasta este structura principală de raportare a performanței, utilizată și pentru raportul de conversie (CS-006) și pentru analiza de la încheierea campaniei (CS-007).
 
 Raportul trebuie să conțină:
 
@@ -630,21 +630,24 @@ Raportul trebuie să conțină:
 * campania;
 * produsul;
 * obiectivul;
+* strategia utilizată;
 * materialele incluse.
 
 ### B. Date
 
 * indicatorii disponibili;
 * valorile înregistrate;
+* conversiile confirmate;
 * sursele;
 * eventualele lipsuri.
 
 ### C. Analiză
 
-* performanța conținutului;
+* performanța conținutului, inclusiv materialele cu performanță bună și slabă;
 * retenția;
 * interacțiunile;
-* interesul comercial;
+* interesul comercial și acțiunile comerciale observate;
+* obiecțiile identificate;
 * performanța campaniei.
 
 ### D. Probleme identificate
@@ -658,16 +661,19 @@ Raportul trebuie să conțină:
 * rezultate confirmate;
 * interpretări;
 * ipoteze;
-* limitări.
+* limitări;
+* lecții învățate.
 
 ### F. Recomandări
 
 * acțiuni prioritare;
 * teste;
 * modificări;
-* direcții pentru următoarea campanie.
+* direcții pentru următoarea perioadă sau campanie.
 
 Raportul trebuie să fie suficient de clar pentru a susține deciziile Andreei.
+
+Rapoartele se păstrează în `05-OUTPUT/`, fără date personale.
 
 ## 17. Responsabilitățile agenților
 

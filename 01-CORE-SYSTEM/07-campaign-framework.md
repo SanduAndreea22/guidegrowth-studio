@@ -246,7 +246,7 @@ Definește acțiunea pe care campania urmărește să o genereze și traseul pri
 
 ## 7. Structura campaniei
 
-Campania poate fi organizată în următoarele etape:
+Campania poate fi organizată în următoarele etape. Acestea sunt etapele campaniei și nu înlocuiesc parcursul cumpărătorului, definit în CS-006 Conversion Framework.
 
 ### Etapa 1. Atragerea atenției
 
@@ -347,7 +347,7 @@ Pentru fiecare material planificat trebuie să definească:
 
 1. Numărul sau identificatorul materialului.
 2. Obiectivul.
-3. Etapa parcursului cumpărătorului.
+3. Etapa parcursului cumpărătorului, conform CS-006 Conversion Framework.
 4. Publicul vizat.
 5. Pilonul de conținut.
 6. Subiectul.
@@ -525,21 +525,7 @@ Modificările strategice trebuie documentate în planul campaniei.
 
 O campanie poate fi considerată încheiată atunci când perioada sau obiectivul stabilit a fost atins, ori când Andreea decide oprirea sau înlocuirea acesteia.
 
-La încheiere, Directorul trebuie să pregătească o analiză care să includă:
-
-1. Obiectivul inițial.
-2. Produsul promovat.
-3. Perioada campaniei.
-4. Strategia utilizată.
-5. Materialele publicate.
-6. Indicatorii disponibili.
-7. Rezultatele comerciale confirmate.
-8. Conținutul cu performanță bună.
-9. Conținutul cu performanță slabă.
-10. Obiecțiile identificate.
-11. Problemele observate.
-12. Lecțiile învățate.
-13. Recomandările pentru următoarea campanie.
+La încheiere, Directorul trebuie să pregătească o analiză folosind structura de raportare din CS-008 Performance Analysis, secțiunea 16, aplicată întregii campanii.
 
 Dacă obiectivul nu a fost atins, raportul trebuie să explice ce informații există și ce aspecte necesită investigație.
 
@@ -563,6 +549,8 @@ Pentru fiecare campanie, Directorul trebuie să poată produce următoarele livr
 12. Recomandările pentru etapa următoare.
 
 Livrabilele trebuie să fie clare, structurate și utilizabile în procesul de lucru.
+
+Brief-urile, calendarele și analizele de campanie se păstrează în `05-OUTPUT/`, fără date personale.
 
 ## 16. Responsabilitățile agenților
 

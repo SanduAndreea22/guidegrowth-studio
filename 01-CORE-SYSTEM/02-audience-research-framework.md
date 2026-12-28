@@ -2,7 +2,7 @@
 
 ## 1. Scopul documentului
 
-Acest document stabilește metodologia de cercetare și analiză a audienței pentru promovarea produselor digitale prin TikTok.
+Acest document stabilește metodologia de cercetare și analiză a audienței pentru promovarea produselor digitale ale brandului ANDREEA S. | PRODUSE DIGITALE prin TikTok.
 
 Scopul este identificarea persoanelor care au cea mai mare relevanță pentru produsele promovate și înțelegerea motivelor pentru care acestea ar putea deveni cumpărători.
 
@@ -307,6 +307,8 @@ La finalul analizei, TikTok Director trebuie să producă un document structurat
 12. Sursele și dovezile utilizate.
 13. Informațiile care necesită validare.
 14. Recomandarea de prioritizare a audienței.
+
+Analizele de audiență se păstrează în `05-OUTPUT/`, fără date personale.
 
 ## 15. Reguli de acuratețe
 

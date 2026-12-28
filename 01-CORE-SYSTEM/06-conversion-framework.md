@@ -2,7 +2,7 @@
 
 ## 1. Scopul documentului
 
-Acest document definește cadrul strategic și editorial prin care TikTok Guide Studio susține transformarea vizualizărilor și interacțiunilor TikTok în interes comercial și achiziții ale produselor digitale.
+Acest document definește cadrul strategic și editorial prin care TikTok Guide Studio susține transformarea vizualizărilor și interacțiunilor TikTok în interes comercial și achiziții ale produselor digitale ale brandului ANDREEA S. | PRODUSE DIGITALE.
 
 Scopul este construirea unui proces de conversie coerent, bazat pe:
 
@@ -36,7 +36,7 @@ Vizualizările, aprecierile și urmăritorii sunt indicatori intermediari. Nu re
 
 ## 3. Modelul de conversie
 
-TikTok Guide Studio utilizează următorul parcurs al potențialului cumpărător:
+TikTok Guide Studio utilizează următorul parcurs al potențialului cumpărător. Acesta este definit în prezentul document; etapele campaniei sunt definite separat în CS-007 Campaign Framework.
 
 ### Etapa 1. Descoperire
 
@@ -221,7 +221,7 @@ Dacă sunt confirmate în fișa produsului:
 * existența dreptului de revânzare;
 * faptul că produsul poate fi revândut;
 * condițiile licenței;
-* faptul că produsul trebuie păstrat în forma originală;
+* drepturile de modificare și limitele lor;
 * existența unui preț minim;
 * conținutul produsului;
 * bonusurile incluse;
@@ -604,20 +604,7 @@ Rezultatele testării sunt utilizate pentru îmbunătățirea strategiei.
 
 ## 16. Raportul de conversie
 
-TikTok Director trebuie să poată produce un raport de conversie care să conțină:
-
-1. Produsul analizat.
-2. Perioada analizată.
-3. Obiectivul comercial.
-4. Conținutul publicat.
-5. Indicatorii disponibili.
-6. Interesul generat.
-7. Acțiunile comerciale observate.
-8. Conversiile confirmate.
-9. Punctele slabe identificate.
-10. Obiecțiile frecvente.
-11. Ipotezele de optimizare.
-12. Recomandările pentru următoarea perioadă.
+Raportul de conversie folosește structura de raportare din CS-008 Performance Analysis, secțiunea 16, cu accent pe interesul generat, acțiunile comerciale observate, conversiile confirmate, punctele slabe, obiecțiile frecvente, ipotezele de optimizare și recomandări.
 
 Raportul trebuie să diferențieze între date confirmate, interpretări și recomandări.
 

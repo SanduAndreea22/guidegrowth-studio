@@ -2,7 +2,7 @@
 
 ## 1. Scopul documentului
 
-Acest document stabilește regulile editoriale pentru crearea conținutului publicat pe TikTok în cadrul brandului propriu de produse digitale.
+Acest document stabilește regulile editoriale pentru crearea conținutului publicat pe TikTok în cadrul brandului ANDREEA S. | PRODUSE DIGITALE.
 
 Scopul său este să asigure că fiecare material creat:
 
@@ -35,7 +35,7 @@ Aceste reguli se aplică următoarelor elemente editoriale:
 11. Structura și coerența mesajelor.
 12. Adaptarea conținutului la obiectivul comercial.
 
-Documentul este utilizat în principal de TikTok Copywriter și TikTok Director, fiecare în limitele responsabilităților stabilite în arhitectura sistemului.
+Documentul este utilizat în principal de TikTok Copywriter și TikTok Director, precum și de Muse TikTok pentru Quality Audit, fiecare în limitele responsabilităților stabilite în arhitectura sistemului.
 
 ## 3. Principii editoriale fundamentale
 
@@ -795,6 +795,9 @@ Toate materialele trebuie să respecte identitatea și regulile stabilite în ce
 * Product Knowledge stabilește informațiile corecte despre produse.
 * TikTok Policies stabilește limitele și regulile platformei.
 * Editorial Guidelines stabilește modul de redactare și prezentare a conținutului.
+* Conversion Framework stabilește parcursul cumpărătorului și principiile de conversie.
+* Campaign Framework stabilește organizarea și etapele campaniilor.
+* Performance Analysis stabilește analiza și raportarea performanței.
 
 Editorial Guidelines nu poate modifica informațiile aprobate despre brand, public sau produse.
 
@@ -891,6 +894,8 @@ Nu se modifică regulile editoriale permanente doar pe baza unui singur rezultat
 * verifică alinierea conținutului cu strategia;
 * analizează performanța;
 * propune optimizări.
+
+Verificarea alinierii cu strategia de către Director nu reprezintă o etapă suplimentară în workflow și nu înlocuiește Quality Audit realizat de Muse TikTok.
 
 ### TikTok Copywriter
 

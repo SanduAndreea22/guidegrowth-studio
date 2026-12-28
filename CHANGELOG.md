@@ -15,16 +15,17 @@
 
 ## 28.12.2026
 
-- `.claude/agents/`: cei trei agenți scriși ca DRAFT, netestați. Motiv: cererea Andreei.
-- `04-PRODUCTS/product-profiles/pachet-business.md`: profil nou, textul de vânzare trimis de Andreea. Motiv: testarea agenților.
+- `.claude/agents/`: cei trei agenți scriși ca DRAFT, netestați. Motiv: cererea Andreei. Commit: `809d171`.
+- `04-PRODUCTS/product-profiles/pachet-business.md`: profil nou, textul de vânzare trimis de Andreea. Motiv: testarea agenților. Commit: `8a6130d`.
 - CS-001 (`01-CORE-SYSTEM/01-brand-identity.md`): document nou, text trimis de Andreea. Motiv: identitatea brandului, primul document Core System. Commit: `7914e81`.
 - CS-002 (`01-CORE-SYSTEM/02-audience-research-framework.md`): document nou, text trimis de Andreea. Motiv: metodologia de cercetare a audienței. Commit: `97fcd0e`.
-- `.claude/agents/tiktok-director.md`: adăugate uneltele WebSearch și WebFetch (rămâne DRAFT). Motiv: cererea Andreei, pentru cercetarea din CS-002.
+- `.claude/agents/tiktok-director.md`: adăugate uneltele WebSearch și WebFetch (rămâne DRAFT). Motiv: cererea Andreei, pentru cercetarea din CS-002. Commit: `4ab92a2`.
 - CS-003 (`01-CORE-SYSTEM/03-product-knowledge-framework.md`): document nou, text trimis de Andreea. Motiv: cunoașterea produselor și fișa de produs. Commit: `f608046`.
-- `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: fișa de produs, DRAFT, după CS-003. Motiv: Andreea a trimis licența pachetului.
+- `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: fișa de produs, DRAFT, după CS-003. Motiv: Andreea a trimis licența pachetului. Commit: `38698e3`.
 - CS-004 (`01-CORE-SYSTEM/04-editorial-guidelines.md`): document nou, text trimis de Andreea. Motiv: regulile editoriale. Commit: `b023d8a`.
 - CS-005 (`01-CORE-SYSTEM/05-tiktok-policies.md`): document nou, text trimis de Andreea. Motiv: regulile de conformitate TikTok. Commit: `e94e91d`.
 - CS-006 (`01-CORE-SYSTEM/06-conversion-framework.md`): document nou, text trimis de Andreea. Motiv: cadrul de conversie. Commit: `8b351ac`.
-- `05-OUTPUT/exemple-de-voce/postare-obosisem.md`: postarea Andreei, salvată ca exemplu de voce; `.claude/agents/tiktok-copywriter.md` (DRAFT) îl citește. Motiv: cererea Andreei.
+- `05-OUTPUT/exemple-de-voce/postare-obosisem.md`: postarea Andreei, salvată ca exemplu de voce; `.claude/agents/tiktok-copywriter.md` (DRAFT) îl citește. Motiv: cererea Andreei. Commit: `08594de`.
 - CS-007 (`01-CORE-SYSTEM/07-campaign-framework.md`): document nou, text trimis de Andreea. Motiv: cadrul de campanie. Commit: `313a5c7`.
 - CS-008 (`01-CORE-SYSTEM/08-performance-analysis.md`): document nou, text trimis de Andreea. Motiv: analiza performanței; Core System complet. Commit: `593b6b9`.
+- CS-001, CS-002, CS-003, CS-004, CS-006, CS-007, CS-008: corecturile din auditul Core System (K1, I1–I5, M1–M3 și sugestiile pentru Core System), autorizate de Andreea. `PROJECT-MANIFEST.md`: scos rândul exemplului de voce din `05-OUTPUT/` (M4). `CHANGELOG.md`: completate commit-urile lipsă (M5). Motiv: coerența Core System înaintea agenților.
