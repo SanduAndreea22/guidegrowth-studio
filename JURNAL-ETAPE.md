@@ -11,11 +11,11 @@ Sursa: `PROMPT-AI-SYSTEM-MANAGER.md`, secțiunile 10 și 11. Stări: FĂCUT, PAR
 | 28.12.2026 | 2. Informațiile lipsă despre licență și revânzare | ÎN AȘTEPTARE | întrebate; lipsesc răspunsurile |
 | — | 3. Analiza publicului țintă | NEÎNCEPUT | avem doar presupuneri |
 | 28.12.2026 | 4. Responsabilitățile | FĂCUT | |
-| 28.12.2026 | 5. Arhitectura propusă | FĂCUT | neaprobată |
+| 28.12.2026 | 5. Arhitectura propusă | FĂCUT | aprobată |
 | 28.12.2026 | 6. Rolurile agenților | FĂCUT | la nivel de propunere |
 | 28.12.2026 | 7. Fluxul de colaborare | FĂCUT | propunere |
 | — | 8. Fișierele de referință | NEÎNCEPUT | lipsesc din analiza prezentată |
 | 28.12.2026 | 9. Registrul postărilor | FĂCUT | propunere; fișierul nu e creat |
 | 28.12.2026 | 10. Criteriile de verificare | FĂCUT | propunere |
-| 28.12.2026 | 11. Arhitectura prezentată pentru aprobare | ÎN AȘTEPTARE | |
-| — | Proiectarea detaliată, implementarea, testarea | NEÎNCEPUT | după aprobare |
+| 28.12.2026 | 11. Arhitectura prezentată pentru aprobare | FĂCUT | aprobată de Andreea |
+| 28.12.2026 | Implementarea și testarea | PARȚIAL | agenții și fișierele create; testul cu 21 de postări în curs |

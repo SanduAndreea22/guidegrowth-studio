@@ -32,3 +32,11 @@
 | AG-004 | `arhiva/v1/02-AGENTS/muse-tiktok-reference.md` | ARHIVAT | 28.12.2026 | `7c51bed` |
 | — | `PROMPT-AI-SYSTEM-MANAGER.md` | DRAFT | — | — |
 | — | `JURNAL-ETAPE.md` | DRAFT | — | — |
+| — | `02-AGENTS/agent-architecture.md` | DRAFT | — | — |
+| — | `02-AGENTS/reguli-continut.md` | DRAFT | — | — |
+| — | `.claude/agents/research.md` | DRAFT | — | — |
+| — | `.claude/agents/strategie.md` | DRAFT | — | — |
+| — | `.claude/agents/content.md` | DRAFT | — | — |
+| — | `.claude/agents/control-calitate.md` | DRAFT | — | — |
+| — | `03-WORKFLOW/flux.md` | DRAFT | — | — |
+| — | `05-OUTPUT/registru-postari.md` | DRAFT | — | — |

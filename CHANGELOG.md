@@ -60,3 +60,4 @@
 - `.claude/agents/`: echipă reconstruită de la zero după lista Andreei: Director, Copywriter, Muse (auditor), research, editor-carusel, arbitru, auditor-reguli (status DRAFT; AG-001 și GOV-001 neactualizate). Flux în `05-OUTPUT/flux-echipa.md`, test în `06-TESTING/agent-tests/test-echipa-noua.md`, prima postare în `05-OUTPUT/PB-CAR-01-PENTRU-ANDREEA.md`. Motiv: cererea Andreei.
 - Sistemul v1 (agenți, arhitectura `02-AGENTS/`, postarea PB-CAR-01, testele agenților) mutat în `arhiva/v1/`, la cererea Andreei. Salvat textul ei `PROMPT-AI-SYSTEM-MANAGER.md`. Motiv: sistemul nou se face după acest prompt.
 - `JURNAL-ETAPE.md`: jurnal nou al etapelor din prompt, cu date și stări, la cererea Andreei.
+- Sistemul v2, după arhitectura aprobată de Andreea (manager + 4 agenți): arhitectură, reguli de conținut, flux, agenți și registru (DRAFT, în testare). Motiv: promptul AI System Manager.
