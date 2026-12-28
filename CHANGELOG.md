@@ -42,3 +42,4 @@
 - `.claude/agents/tiktok-copywriter.md` §2, `.claude/agents/muse-tiktok.md` §9, `02-AGENTS/muse-tiktok-reference.md` §11: clarificate formulările ambigue privind deciziile Andreei și problemele CRITICAL/HIGH, fără schimbarea ierarhiei. Motiv: autorizarea Andreei. Commit: `7c51bed`.
 - `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: fișa refăcută după structura CS-003 §5, cu sursa la fiecare drept și contradicțiile din licență; rămâne DRAFT până la verificarea Andreei. Motiv: cererea Andreei.
 - `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: consemnată confirmarea Andreei că are dovada achiziției (document neverificat); fișa rămâne DRAFT.
+- `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: Andreea confirmă că dovada achiziției are numele complet, data și emitentul cerute; fișa rămâne DRAFT.

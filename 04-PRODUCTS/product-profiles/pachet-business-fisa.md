@@ -64,7 +64,7 @@ Profilul audienței se stabilește prin Audience Research.
 
 ## E. Drepturi de utilizare și revânzare
 
-**Condiție de bază:** licența cere dovada achiziției de la procesatorul de plăți, cu numele complet al cumpărătorului și data; în lipsa ei, drepturile sunt nule [L p.1]. Andreea confirmă că are dovada, trimisă automat de platformă [A]. Documentul nu a fost verificat, deci prezența numelui complet, a datei și emiterea de către procesatorul de plăți sunt **NEVERIFICATE**. Dovada nu se salvează în repository.
+**Condiție de bază:** licența cere dovada achiziției de la procesatorul de plăți, cu numele complet al cumpărătorului și data; în lipsa ei, drepturile sunt nule [L p.1]. Andreea confirmă că are dovada, trimisă automat de platformă [A]. Andreea confirmă și că dovada îndeplinește condițiile licenței: emisă de procesatorul de plăți, cu numele ei complet și data [A]. Documentul nu a fost văzut de Claude Code. Dovada nu se salvează în repository.
 
 ### E.1. Revânzare
 - Există drept de revânzare? **Da** [L p.1]
@@ -164,15 +164,14 @@ A doua afirmație numește brandul original numai generic; numele autorului nu s
 - Venit sigur, câștiguri, sursă de venit „sigură și scalabilă”, vânzări garantate, revânzare fără efort, rezultate „chiar dacă pornești de la zero”.
 
 ## I. Informații lipsă
-1. Verificarea dovezii achiziției: numele complet, data și emitentul.
-2. Prețul de achiziție și prețul de vânzare.
-3. Procesatorul de plăți și modul de livrare.
-4. Ghidurile integrale (conținut, format, limbă).
-5. Statutul videoclipurilor, al bonusului și al suportului, inclusiv dacă se pot revinde.
-6. Răspunsul autorului la contradicțiile din E.6.
-7. Acordul scris pentru numele autorului în reclame, dacă va fi nevoie.
-8. Confirmarea că V2.0 este licența în vigoare.
-9. Verificarea eligibilității pe TikTok (CS-005 §6): neefectuată.
+1. Prețul de achiziție și prețul de vânzare.
+2. Procesatorul de plăți și modul de livrare.
+3. Ghidurile integrale (conținut, format, limbă).
+4. Statutul videoclipurilor, al bonusului și al suportului, inclusiv dacă se pot revinde.
+5. Răspunsul autorului la contradicțiile din E.6.
+6. Acordul scris pentru numele autorului în reclame, dacă va fi nevoie.
+7. Confirmarea că V2.0 este licența în vigoare.
+8. Verificarea eligibilității pe TikTok (CS-005 §6): neefectuată.
 
 ## J. Surse
 
@@ -180,4 +179,4 @@ A doua afirmație numește brandul original numai generic; numele autorului nu s
 |---|---|---|
 | [L] | Licența „Pachet BUSINESS”, V2.0, 13.10.2025, emitent Dana.DigitalMom, cod PLR-CERT-DDM-BUS-V2.0; PDF de 13 pagini primit de la Andreea, nesalvat în repository. p.1–9 licența, p.10–12 anexele I–III, p.13 politica de retur. | Drepturi, restricții, preț minim, atribuire |
 | [V] | `04-PRODUCTS/product-profiles/pachet-business.md`, textul de vânzare trimis de Andreea | Modul de prezentare; nu dovedește drepturi, beneficii sau rezultate |
-| [A] | Confirmările Andreei în conversația de lucru: promovarea se adresează celor care vor să revândă; are dovada achiziției, trimisă automat de platformă | Orientarea de promovare; existența dovezii |
+| [A] | Confirmările Andreei în conversația de lucru: promovarea se adresează celor care vor să revândă; are dovada achiziției, trimisă automat de platformă | Orientarea de promovare; existența dovezii și condițiile ei |
