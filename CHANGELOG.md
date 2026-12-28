@@ -17,3 +17,4 @@
 
 - `.claude/agents/`: cei trei agenți scriși ca DRAFT, netestați. Motiv: cererea Andreei.
 - `04-PRODUCTS/product-profiles/pachet-business.md`: profil nou, textul de vânzare trimis de Andreea. Motiv: testarea agenților.
+- CS-001 (`01-CORE-SYSTEM/01-brand-identity.md`): document nou, text trimis de Andreea. Motiv: identitatea brandului, primul document Core System.
