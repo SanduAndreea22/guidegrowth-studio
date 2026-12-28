@@ -46,4 +46,4 @@
 - `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: fișa completată din folderul pachetului (într-o altă sesiune), trimisă și aprobată de Andreea; readăugată confirmarea dovezii de achiziție. Datele din ghiduri, listă, folder și licența Marketing nu au fost reverificate de Claude Code. Motiv: aprobarea Andreei. Commit: `b357875`.
 - `04-PRODUCTS/product-profiles/pachet-business-fisa.md`: adăugat prețul de vânzare (70 €) și prețul cu reducere (64,99 €). Motiv: confirmarea Andreei. Commit: `77957d4`.
 - `06-TESTING/test-tiktok-director.md`: primul test documentat al TikTok Director (PASS WITH CORRECTIONS, în așteptarea evaluării Andreei). Motiv: cererea Andreei.
-- `06-TESTING/test-plan.md`: planul de testare trimis de Andreea; raportul Directorului mutat în `06-TESTING/agent-tests/`, conform §14. Motiv: stabilirea metodologiei de testare.
+- `06-TESTING/test-plan.md`: planul de testare trimis de Andreea; raportul Directorului mutat în `06-TESTING/agent-tests/`, conform §14. Motiv: stabilirea metodologiei de testare. Commit: `8e55ce9`.
