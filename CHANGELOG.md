@@ -16,3 +16,4 @@
 ## 28.12.2026
 
 - `.claude/agents/`: cei trei agenți scriși ca DRAFT, netestați. Motiv: cererea Andreei.
+- `04-PRODUCTS/product-profiles/pachet-business.md`: profil nou, textul de vânzare trimis de Andreea. Motiv: testarea agenților.
