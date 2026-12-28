@@ -32,4 +32,4 @@
 - `02-AGENTS/agent-architecture.md`: document nou, text trimis de Andreea. Motiv: arhitectura comună a celor trei agenți. Commit: `4fdffd5`.
 - `02-AGENTS/tiktok-director-reference.md`: document nou, text trimis de Andreea. Motiv: referința agentului TikTok Director. Commit: `d0a0ec4`.
 - `02-AGENTS/tiktok-copywriter-reference.md`: document nou, text trimis de Andreea. Motiv: referința agentului TikTok Copywriter. Commit: `0518a87`.
-- `02-AGENTS/muse-tiktok-reference.md`: document nou, text trimis de Andreea. Motiv: referința agentului Muse TikTok.
+- `02-AGENTS/muse-tiktok-reference.md`: document nou, text trimis de Andreea. Motiv: referința agentului Muse TikTok. Commit: `77fbd7a`.
