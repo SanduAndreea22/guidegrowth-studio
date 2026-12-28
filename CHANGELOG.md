@@ -25,3 +25,4 @@
 - CS-004 (`01-CORE-SYSTEM/04-editorial-guidelines.md`): document nou, text trimis de Andreea. Motiv: regulile editoriale. Commit: `b023d8a`.
 - CS-005 (`01-CORE-SYSTEM/05-tiktok-policies.md`): document nou, text trimis de Andreea. Motiv: regulile de conformitate TikTok. Commit: `e94e91d`.
 - CS-006 (`01-CORE-SYSTEM/06-conversion-framework.md`): document nou, text trimis de Andreea. Motiv: cadrul de conversie. Commit: `8b351ac`.
+- `05-OUTPUT/exemple-de-voce/postare-obosisem.md`: postarea Andreei, salvată ca exemplu de voce; `.claude/agents/tiktok-copywriter.md` (DRAFT) îl citește. Motiv: cererea Andreei.

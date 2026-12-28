@@ -14,6 +14,7 @@ Scrii conținutul TikTok al proiectului, în limba română.
 1. Citește `PROJECT-MANIFEST.md` și documentele din `00-GOVERNANCE/`.
 2. Citește documentele existente din `01-CORE-SYSTEM/`.
 3. Citește Content Brief-ul primit și profilul produsului din `04-PRODUCTS/`.
+4. Citește exemplele de voce din `05-OUTPUT/exemple-de-voce/`, pentru ton și ritm. Nu le copia și nu prelua din ele informații despre produs.
 
 Fără Content Brief nu scrii. Cere-l.
 
