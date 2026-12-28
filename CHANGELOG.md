@@ -58,3 +58,4 @@
 - `01-CORE-SYSTEM/05-tiktok-policies.md` (§5.3, interpretare aprobată de Andreea: posibilitatea fără rezultat nu e afirmație despre venituri) și `.claude/agents/tiktok-director.md` (aliniere). Motiv: O6; aprobare explicită a Andreei. Commit: `cce020c`.
 - `06-TESTING/`: retest după interpretarea §5.3 (RT5). Motiv: aprobarea Andreei.
 - `.claude/agents/`: echipă reconstruită de la zero după lista Andreei: Director, Copywriter, Muse (auditor), research, editor-carusel, arbitru, auditor-reguli (status DRAFT; AG-001 și GOV-001 neactualizate). Flux în `05-OUTPUT/flux-echipa.md`, test în `06-TESTING/agent-tests/test-echipa-noua.md`, prima postare în `05-OUTPUT/PB-CAR-01-PENTRU-ANDREEA.md`. Motiv: cererea Andreei.
+- Sistemul v1 (agenți, arhitectura `02-AGENTS/`, postarea PB-CAR-01, testele agenților) mutat în `arhiva/v1/`, la cererea Andreei. Salvat textul ei `PROMPT-AI-SYSTEM-MANAGER.md`. Motiv: sistemul nou se face după acest prompt.
