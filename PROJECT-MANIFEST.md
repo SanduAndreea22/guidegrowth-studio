@@ -9,3 +9,6 @@
 | GOV-004 | `00-GOVERNANCE/file-management-rules.md` | VERIFIED | 27.12.2026 | `8f6dbbd` |
 | GOV-005 | `00-GOVERNANCE/version-control.md` | VERIFIED | 27.12.2026 | `8f6dbbd` |
 | — | `CLAUDE.md` | VERIFIED | 27.12.2026 | `8f6dbbd` |
+| — | `.claude/agents/tiktok-director.md` | DRAFT | — | — |
+| — | `.claude/agents/tiktok-copywriter.md` | DRAFT | — | — |
+| — | `.claude/agents/muse-tiktok.md` | DRAFT | — | — |

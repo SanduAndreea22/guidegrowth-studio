@@ -12,3 +12,7 @@
 - GOV-004 File Management Rules: document nou, text trimis de Andreea, în `00-GOVERNANCE/file-management-rules.md`. Motiv: regulile de administrare a fișierelor. Commit: `0fa0aaa`.
 - GOV-005 (`00-GOVERNANCE/version-control.md`): document nou, text trimis de Andreea. Motiv: regulile de gestionare a modificărilor. În manifest s-a eliminat coloana de versiune, pentru că documentele nu au versiuni numerotate. Commit: `48d5b27`.
 - `00-GOVERNANCE/` (GOV-001 – GOV-005) și `CLAUDE.md`: aplicate corecturile din audit (A1, A2, B1–B8, C1–C4, D). Motiv: eliminarea contradicțiilor și a lacunelor, la cererea Andreei. Commit: `8f6dbbd`.
+
+## 28.12.2026
+
+- `.claude/agents/`: cei trei agenți scriși ca DRAFT, netestați. Motiv: cererea Andreei.
