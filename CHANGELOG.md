@@ -51,4 +51,4 @@
 - `.claude/agents/tiktok-director.md` (poarta de risc, identificatori, preț, separare video/descriere, citarea politicilor) și `pachet-business-fisa.md` (B.5, B.6, restricția denumirii, preț activ, eligibilitate). Motiv: corecturile P1–P5 și F1, autorizate de Andreea. Commit: `6c04bdc`.
 - `06-TESTING/agent-tests/retest-tiktok-director.md` și `director-td/RT-*`: retestare după corecturi (PASS WITH CORRECTIONS); erată P5 în raportul TD. Motiv: cererea Andreei.
 - `.claude/agents/tiktok-director.md` (criterii de risc, CTA, revânzarea în lanț, sursele politicilor) și `pachet-business-fisa.md` (lanț nu ca argument; F1 NOT TESTED). Motiv: O1–O3 și F1, autorizate de Andreea. Commit: `a8968d3`.
-- `.claude/agents/tiktok-director.md`: departajarea rândurilor din tabelul de risc (O1, runda 2). Motiv: inconsistență constatată la retest.
+- `.claude/agents/tiktok-director.md`: departajarea rândurilor din tabelul de risc (O1, runda 2). Motiv: inconsistență constatată la retest. Commit: `73ba625`.
