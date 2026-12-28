@@ -54,3 +54,4 @@
 - `.claude/agents/tiktok-director.md`: departajarea rândurilor din tabelul de risc (O1, runda 2). Motiv: inconsistență constatată la retest. Commit: `73ba625`.
 - `06-TESTING/`: rezultatele O1–O3 și F1 (RT2, RT3); O1–O3 trec, F1 NOT TESTED, O5 deschisă. Motiv: cererea Andreei.
 - `.claude/agents/tiktok-director.md` (decizia de a scrie materialul; referirile la venituri) și `pachet-business-fisa.md` (H.5). Motiv: O5 și O6, a treia rundă autorizată de Andreea. Commit: `841a9d6`.
+- `06-TESTING/`: a treia rundă (RT4) și inventarul blocajelor; O5 PASS, O6 FAIL, F1 NOT TESTED. Motiv: cererea Andreei.

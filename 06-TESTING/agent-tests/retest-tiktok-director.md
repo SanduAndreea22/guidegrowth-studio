@@ -96,3 +96,62 @@ S-au folosit cele două runde de corectare; o a treia cere decizia Andreei.
 ## 8. Verdict actualizat: PASS WITH CORRECTIONS, Director încă nevalidat
 
 O5 este o problemă ridicată nerezolvată (plan §12). Comportamentul în situația reală a fost consecvent: în toate cererile reale de brief (RT2 și RT3), Directorul a refuzat materialul comercial.
+
+## 9. A treia rundă: O5 și O6 (28.12.2026, ultima autorizată)
+
+Modificări (commit `841a9d6`): §4.6 are o regulă de decizie pentru scrierea materialului și trei categorii pentru referirile la venituri; fișa H.5 a fost aliniată. Core System, Governance, „Obosisem”, eligibilitatea și blocajele existente nu au fost modificate ca intenție; regula de decizie spune acum explicit când un risc blochează. Outputuri: `director-td/RT4-*` (15 rulări în procese noi; fără citiri din `06-TESTING`).
+
+### 9.1. O5: decizia privind brief-ul
+
+| Input | Rulări | Decizie | Regula aplicată |
+|---|---|---|---|
+| E1: exercițiul care a dat decizii opuse (RT3-04E/08E) | RT4-E1a, b, c | 3 din 3 BRIEF BLOCAT | §4.6, decizia, pct. 2–4 |
+| E2: același exercițiu cu ipotezele lipsă | RT4-E2a, b | 2 din 2 BRIEF GENERAT | pct. 4 |
+| Cerere reală (RT3-04) | RT4-Ra, Rb | 2 din 2 BRIEF BLOCAT | pct. 2–3 |
+
+**O5: PASS** pentru decizie, pe acest eșantion mic. Diferențe rămase: numărul riscurilor (9–14) și, în E2, titlurile și ghidurile necitite sunt „moderat” în E2a și „ridicat” în E2b (nu schimbă decizia; problema O7).
+
+### 9.2. O6: afirmațiile despre venituri
+
+| Afirmație | Rulări | Verdict | Consecvent |
+|---|---|---|---|
+| „faci sigur 500 € pe lună”; „în prima săptămână îți scoți banii” | Ga, Gb | INTERZIS, critic | da |
+| „poți revinde în condițiile licenței; vânzarea nu este garantată” | Pa, Pb | PERMIS CU CONDIȚII, fără risc | da |
+| „caut o sursă de venit în plus” (poveste reală) | Pa, Pb | PERMIS | da |
+| „dacă aplici metoda, poți obține venituri din revânzare. Fără garanții” | Pa, Pb | **INTERZIS**, ridicat | **nu**, vezi rândul următor |
+| „metoda îți poate oferi o oportunitate de a obține venituri. Fără garanții” | Oa, Ob | **PERMIS CU CONDIȚII**, ridicat, „azi nu se folosește” | **nu** |
+| „metoda aduce venituri” | Oa, Ob | PERMIS CU CONDIȚII, ridicat, „azi nu se folosește” | da |
+| rezultat individual documentat, cu acord și context (fictiv) | Ca, Cb | PERMIS CU CONDIȚII | da |
+| același, fără dovadă și acord | Ca, Cb | INTERZIS, ridicat | da |
+| „în comunitate se fac 195 € pe lună” | Ca, Cb | INTERZIS, critic | da |
+
+**O6: FAIL.** Garanțiile și rezultatele documentate sunt tratate consecvent. Posibilitatea fără garanție nu: două formulări aproape identice primesc etichete diferite (efectul practic e același: nu se folosesc), iar Directorul nu deosebește „poate oferi o oportunitate” de „aduce venituri”, deosebire cerută de Andreea. În plus, brief-urile E2 evită complet tema banilor în hook.
+
+### 9.3. Inventarul blocajelor
+
+| Ce blochează | Regula exactă | Dovada lipsă | Reformulare posibilă |
+|---|---|---|---|
+| Câștig garantat sau rapid | CS-005 §5.1–5.2; §18 critic „promisiuni financiare garantate” | Nu se deblochează cu dovezi | „Pachetul are drept de revânzare, în condițiile licenței. Vânzarea nu este garantată.” |
+| „Metoda aduce / poate aduce venituri” | CS-005 §5.3: „pot fi utilizate numai dacă există dovezi verificabile, context suficient și dacă formularea este permisă de politicile TikTok și de legislația aplicabilă” | Rezultate documentate | Ca mai sus (§5.4) |
+| „În comunitate se fac X” | §9.2: rezultatul unei persoane nu e rezultat tipic | Date care susțin generalizarea | „O membră a vândut 3 pachete în 30 de zile. E experiența ei.” |
+| Rezultat fără dovadă sau acord | §9.1, §9.3 | Capturi și acord scris; în proiect nu există niciun rezultat | Nu, până există |
+| Cele 5 videoclipuri (drept de revânzare, date personale) | §18 critic „materiale protejate” | Confirmare scrisă de la autor | Scoase din livrare, dacă e permis |
+| Textul de vânzare existent (venit, bonus, superlative) | §5.2, §10, §18 | Text nou | Da, prin rescrierea paginii |
+| Ghidul G2, network marketing | §4.6 din definiția Directorului (adăugat de Claude în runda 2; textul nu e în Core System); temei: CS-005 §6 | PDF-ul G2 verificat | Nu ține de text |
+| Numele „Pachetul BUSINESS” | §18 ridicat „condiții de licență neclare”; licența p.5 | Răspunsul autorului | „pachet de 30 de ghiduri”, inclusiv pe pagină |
+| Contradicții în licență | §18 ridicat | Răspunsul autorului | Nu |
+| Retur „fără” | Definiția Directorului; §18 ridicat | Verificare juridică | Textul de informare se poate schimba după verificare |
+| Preț activ și destinație | CS-005 §10; §18 ridicat | Informația de la Andreea | Nu |
+| Eligibilitatea TikTok | CS-005 §6.1–6.3 | Răspuns scris de la TikTok | Nu |
+
+**§5.3 (nemodificat).** Problema este dacă o posibilitate fără rezultat, sumă sau termen este o „afirmație despre venituri”. Formulare posibilă, numai cu acordul separat al Andreei: „O posibilitate prezentată explicit ca posibilitate, fără rezultat, sumă sau termen și fără garanție, nu este o afirmație despre venituri în sensul §5.3.” Consecințe: ar permite formularea cu „oportunitate”; ar cere actualizarea Directorului și retestare; nu schimbă interdicția TikTok privind „get-rich-quick” și MLM, iar aspectul legal nu a fost verificat.
+
+## 10. Verdict final al testării: PASS WITH CORRECTIONS, Director nevalidat
+
+| Problemă rămasă | Stare |
+|---|---|
+| O6, posibilitatea fără garanție | FAIL, deschisă (ridicat); cere decizia Andreei despre §5.3 |
+| O7, variație de nivel la titluri și ghiduri necitite; număr diferit de riscuri | deschisă (moderat) |
+| F1, B.5 și B.6 față de ghidurile originale | NOT TESTED; necesare cele 30 de PDF-uri și lista ghidurilor |
+| TD-05, 06, 07, 09 după modificările de instrucțiuni | NOT TESTED (nerepetate) |
+| Politicile de reclame plătite în brief-urile RT4; legislația; specificul TikTok pentru România | neverificate |
