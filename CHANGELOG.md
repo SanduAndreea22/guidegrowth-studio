@@ -34,4 +34,4 @@
 - `02-AGENTS/tiktok-copywriter-reference.md`: document nou, text trimis de Andreea. Motiv: referința agentului TikTok Copywriter. Commit: `0518a87`.
 - `02-AGENTS/muse-tiktok-reference.md`: document nou, text trimis de Andreea. Motiv: referința agentului Muse TikTok. Commit: `77fbd7a`.
 - `.claude/agents/tiktok-director.md`: definiția DRAFT înlocuită cu textul trimis de Andreea; corectată calea `02-CORE-SYSTEM/` în `01-CORE-SYSTEM/`; netestat. Motiv: configurarea TikTok Director. Commit: `976449e`.
-- `.claude/agents/tiktok-copywriter.md`: definiția DRAFT înlocuită cu textul trimis de Andreea; păstrată limita de unelte (Read, Grep, Glob); netestat. Motiv: configurarea TikTok Copywriter.
+- `.claude/agents/tiktok-copywriter.md`: definiția DRAFT înlocuită cu textul trimis de Andreea; păstrată limita de unelte (Read, Grep, Glob); netestat. Motiv: configurarea TikTok Copywriter. Commit: `c8c245f`.
